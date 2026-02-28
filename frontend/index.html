@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VYBE — Dress Your Reality | AI Fashion Try-On & Wardrobe</title>
+  <meta name="description"
+    content="VYBE merges AI and fashion. Try any outfit on your body, get fit intelligence, and build your digital wardrobe. Dress Your Reality — Coming 2025.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="VYBE — Dress Your Reality">
+  <meta property="og:description"
+    content="AI-powered fashion: virtual try-on, fit intelligence, and digital wardrobe. Coming 2025.">
+  <meta property="og:image" content="./assets/images/og-image.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vybe.style">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="VYBE — Dress Your Reality">
+  <meta name="twitter:description"
+    content="AI-powered fashion: virtual try-on, fit intelligence, and digital wardrobe.">
+  <meta name="twitter:image" content="./assets/images/og-image.jpg">
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://vybe.style">
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/sections/nav.css">
+  <link rel="stylesheet" href="css/sections/hero.css">
+  <link rel="stylesheet" href="css/sections/marquee.css">
+  <link rel="stylesheet" href="css/sections/outfit-cards.css">
+  <link rel="stylesheet" href="css/sections/polaroids.css">
+  <link rel="stylesheet" href="css/sections/how-it-works.css">
+  <link rel="stylesheet" href="css/sections/wardrobe.css">
+  <link rel="stylesheet" href="css/sections/competitor.css">
+  <link rel="stylesheet" href="css/sections/poll.css">
+  <link rel="stylesheet" href="css/sections/footer.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- NAVIGATION                                  -->
+  <!-- ═══════════════════════════════════════════ -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav__logo">VYBE</a>
+
+    <div class="nav__links" id="nav-links">
+      <a href="#style-cards" class="nav__link">TRY-ON</a>
+      <a href="#wardrobe" class="nav__link">WARDROBE</a>
+      <a href="#how-it-works" class="nav__link">HOW IT WORKS</a>
+      <a href="#poll" class="nav__link">EARLY ACCESS</a>
+    </div>
+
+    <button class="nav__cta" id="nav-cta">Join Waitlist</button>
+
+    <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Overlay Menu -->
+  <div class="nav__overlay" id="nav-overlay">
+    <a href="#style-cards" class="nav__overlay-link">TRY-ON</a>
+    <a href="#wardrobe" class="nav__overlay-link">WARDROBE</a>
+    <a href="#how-it-works" class="nav__overlay-link">HOW IT WORKS</a>
+    <a href="#poll" class="nav__overlay-link">EARLY ACCESS</a>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- HERO SECTION — WISE BRAND STYLE             -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <!-- Background Image -->
+    <div class="hero__bg" id="hero-bg" style="background-image: url('assets/images/hero/hero-bg.jpg');"></div>
+
+    <!-- Background Watermark -->
+    <div class="hero__watermark">VYBE</div>
+
+    <!-- Main Headline (top-left) -->
+    <div class="hero__headline" id="hero-headline">
+      <div class="hero__headline-word">
+        <span>DRESS</span>
+      </div>
+      <div class="hero__headline-word">
+        <span>YOUR</span>
+      </div>
+      <div class="hero__headline-word hero__headline-word--gradient">
+        <span>REALITY</span>
+      </div>
+    </div>
+
+    <!-- Floating Text (top-right) -->
+    <div class="hero__floating-text">
+      <p class="hero__caption">
+        WE MERGE THE DIGITAL POSSIBILITIES<br>
+        AND THE NEEDS OF YOUR WARDROBE
+      </p>
+      <div class="hero__play-btn">
+        <button class="play-btn" id="play-btn">
+          <span class="play-btn__circle">▶</span>
+          <span class="play-btn__text">What is VYBE?</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Bottom-Left Text -->
+    <p class="hero__bottom-text">
+      WE BUILT THE FASHION INTELLIGENCE LAYER<br>
+      THAT EXISTS BETWEEN YOU AND EVERY<br>
+      PIECE OF CLOTHING IN THE WORLD
+    </p>
+
+    <!-- Frosted Glass Letters -->
+    <div class="hero__frosted">VYBE</div>
+
+    <!-- Floating Cards (right side) -->
+    <div class="hero__cards">
+      <div class="hero__card">
+        <div class="hero__card-image"
+          style="background: linear-gradient(135deg, var(--purple-tint), var(--gold-light));"
+          aria-label="AI style preview 1"></div>
+      </div>
+      <div class="hero__card">
+        <div class="hero__card-image"
+          style="background: linear-gradient(135deg, var(--gold-light), var(--purple-tint));"
+          aria-label="AI style preview 2"></div>
+      </div>
+      <div class="hero__card">
+        <div class="hero__card-image" style="background: linear-gradient(135deg, var(--purple-tint), var(--cream));"
+          aria-label="AI style preview 3"></div>
+      </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="hero__scroll">
+      <span>SCROLL DOWN</span>
+      <span class="hero__scroll-arrow">↓</span>
+    </div>
+  </section>
+
+  <!-- Video Modal -->
+  <div class="video-modal" id="video-modal">
+    <button class="video-modal__close" id="video-modal-close">✕</button>
+    <div class="video-modal__content">
+      <p>[ VYBE Brand Video — Coming Soon ]</p>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- TOP MARQUEE STRIP                           -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="marquee" id="marquee-top">
+    <div class="marquee__inner">
+      <div class="marquee__track">
+        <span class="marquee__item">VYBE</span>
+        <span class="marquee__star">✦</span>
+        <span class="marquee__item">DRESS YOUR REALITY</span>
+        <span class="marquee__star">✦</span>
+        <span class="marquee__item">VIRTUAL TRY-ON</span>
+        <span class="marquee__star">✦</span>
+        <span class="marquee__item">AI WARDROBE</span>
+        <span class="marquee__star">✦</span>
+        <span class="marquee__item">FIT INTELLIGENCE</span>
+        <span class="marquee__star">✦</span>
+        <span class="marquee__item">ANY BRAND</span>
+        <span class="marquee__star">✦</span>
+        <span class="marquee__item">COMING 2025</span>
+        <span class="marquee__star">✦</span>
+        <!-- Duplicate for seamless loop -->
+        <span class="marquee__item">VYBE</span>
+        <span class="marquee__star">✦</span>
+        <span class="marquee__item">DRESS YOUR REALITY</span>
+        <span class="marquee__star">✦</span>
+        <span class="marquee__item">VIRTUAL TRY-ON</span>
+        <span class="marquee__star">✦</span>
+        <span class="marquee__item">AI WARDROBE</span>
+        <span class="marquee__star">✦</span>
+        <span class="marquee__item">FIT INTELLIGENCE</span>
+        <span class="marquee__star">✦</span>
+        <span class="marquee__item">ANY BRAND</span>
+        <span class="marquee__star">✦</span>
+        <span class="marquee__item">COMING 2025</span>
+        <span class="marquee__star">✦</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- STYLE CARDS — DeepStyle Reference           -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="style-cards" id="style-cards">
+    <div class="style-cards__inner">
+      <!-- Decorative emojis -->
+      <span class="style-cards__emoji-left">🌻</span>
+      <span class="style-cards__emoji-right">🌸</span>
+
+      <!-- Header -->
+      <div class="style-cards__header reveal">
+        <h2 class="style-cards__title">CHOOSE YOUR STYLE PERSONALITY</h2>
+        <p class="style-cards__subtitle">Summer Collection · Trendy · Expressive · You</p>
+      </div>
+
+      <!-- Scattered Cards -->
+      <div class="style-cards__grid">
+        <!-- Card 1 -->
+        <div class="style-card style-card--1">
+          <div class="style-card__image-placeholder" style="background: var(--orange);">
+            <img src="assets/images/outfits/outfit-01.jpg" alt="Streetwear virtual try-on style"
+              class="style-card__image" loading="lazy"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <span style="display:none;" class="style-card__image-placeholder">[ AI IMAGE — outfit-01.jpg ]</span>
+          </div>
+          <div class="style-card__label">
+            <h3>VIRTUAL TRY-ON</h3>
+            <p>See it on your body</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="style-card style-card--2">
+          <div class="style-card__image-placeholder" style="background: var(--blue-card);">
+            <img src="assets/images/outfits/outfit-02.jpg" alt="AI wardrobe style preview" class="style-card__image"
+              loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <span style="display:none;" class="style-card__image-placeholder">[ AI IMAGE — outfit-02.jpg ]</span>
+          </div>
+          <div class="style-card__label">
+            <h3>AI WARDROBE</h3>
+            <p>Your digital closet</p>
+          </div>
+        </div>
+
+        <!-- Card 3 — Center/Largest -->
+        <div class="style-card style-card--3">
+          <span class="style-cards__sticker style-cards__sticker--star style-cards__sticker--star-top">✦</span>
+          <div class="style-card__image-placeholder" style="background: var(--purple);">
+            <img src="assets/images/outfits/outfit-03.jpg" alt="Fit intelligence style analysis"
+              class="style-card__image" loading="lazy"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <span style="display:none;" class="style-card__image-placeholder">[ AI IMAGE — outfit-03.jpg ]</span>
+          </div>
+          <div class="style-card__label">
+            <h3>FIT INTELLIGENCE</h3>
+            <p>AI-powered fit analysis</p>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="style-card style-card--4">
+          <div class="style-card__image-placeholder" style="background: var(--teal);">
+            <img src="assets/images/outfits/outfit-04.jpg" alt="Multi-brand fashion try-on" class="style-card__image"
+              loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <span style="display:none;" class="style-card__image-placeholder">[ AI IMAGE — outfit-04.jpg ]</span>
+          </div>
+          <div class="style-card__label">
+            <h3>ANY BRAND</h3>
+            <p>Every store, one platform</p>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="style-card style-card--5">
+          <div class="style-card__image-placeholder" style="background: var(--pink);">
+            <img src="assets/images/outfits/outfit-05.jpg" alt="Digital wardrobe collection" class="style-card__image"
+              loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <span style="display:none;" class="style-card__image-placeholder">[ AI IMAGE — outfit-05.jpg ]</span>
+          </div>
+          <div class="style-card__label">
+            <h3>DIGITAL WARDROBE</h3>
+            <p>Build your collection</p>
+          </div>
+        </div>
+
+        <!-- Decorative stickers -->
+        <span class="style-cards__sticker style-cards__sticker--star" style="top: 60px; left: 180px;">✦</span>
+        <span class="style-cards__sticker" style="top: 30px; right: 120px; font-size: 20px;">🌸</span>
+      </div>
+
+      <!-- Rotating Badge -->
+      <div class="style-cards__badge">
+        <div class="style-cards__badge-circle">
+          <svg class="style-cards__badge-text" viewBox="0 0 80 80">
+            <defs>
+              <path id="circlePath" d="M 40, 40 m -30, 0 a 30,30 0 1,1 60,0 a 30,30 0 1,1 -60,0" />
+            </defs>
+            <text>
+              <textPath href="#circlePath">EXPLORE MORE COLLECTION ▶ EXPLORE MORE ▶</textPath>
+            </text>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Quote -->
+      <div class="style-cards__quote reveal">
+        <span class="style-cards__quote-mark">"</span>
+        <p class="style-cards__quote-text">
+          I've never been this confident buying clothes online.
+          This changes everything about how I shop.
+        </p>
+        <span class="style-cards__quote-author">— Early Tester, VYBE Beta</span>
+      </div>
+
+      <!-- CTA -->
+      <div class="style-cards__cta reveal">
+        <button class="btn btn--outline">EXPLORE MORE COLLECTION →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- SCATTERED POLAROID OUTFITS                  -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="polaroids" id="polaroids">
+    <!-- Left Content -->
+    <div class="polaroids__content">
+      <span class="polaroids__label section-headline">EXPLORE STYLES</span>
+      <h2 class="polaroids__title section-headline">EVERY OUTFIT</h2>
+      <h2 class="polaroids__title polaroids__title-accent section-headline">ON YOU.</h2>
+      <p class="polaroids__desc reveal">
+        Paste any URL from Myntra, Amazon, Zara, ASOS or anywhere.
+        See it on a model in your exact size with AI fit analysis.
+        Shop with complete confidence for the first time.
+      </p>
+      <div class="polaroids__cta reveal">
+        <button class="btn btn--primary">Try It First →</button>
+      </div>
+    </div>
+
+    <!-- Polaroid Cards -->
+    <div class="polaroid-card polaroid-1" data-rotate="-14">
+      <img src="assets/images/outfits/outfit-01.jpg" alt="Fashion outfit style 1" class="polaroid-card__image"
+        loading="lazy" onerror="this.style.background='var(--cream)';">
+    </div>
+    <div class="polaroid-card polaroid-2" data-rotate="8">
+      <img src="assets/images/outfits/outfit-02.jpg" alt="Fashion outfit style 2" class="polaroid-card__image"
+        loading="lazy" onerror="this.style.background='var(--cream)';">
+    </div>
+    <div class="polaroid-card polaroid-3" data-rotate="-5">
+      <img src="assets/images/outfits/outfit-03.jpg" alt="Fashion outfit style 3" class="polaroid-card__image"
+        loading="lazy" onerror="this.style.background='var(--cream)';">
+    </div>
+    <div class="polaroid-card polaroid-4" data-rotate="16">
+      <img src="assets/images/outfits/outfit-04.jpg" alt="Fashion outfit style 4" class="polaroid-card__image"
+        loading="lazy" onerror="this.style.background='var(--cream)';">
+    </div>
+    <div class="polaroid-card polaroid-5" data-rotate="-10">
+      <img src="assets/images/outfits/outfit-05.jpg" alt="Fashion outfit style 5" class="polaroid-card__image"
+        loading="lazy" onerror="this.style.background='var(--cream)';">
+    </div>
+    <div class="polaroid-card polaroid-6" data-rotate="4">
+      <img src="assets/images/outfits/outfit-06.jpg" alt="Fashion outfit style 6" class="polaroid-card__image"
+        loading="lazy" onerror="this.style.background='var(--cream)';">
+    </div>
+    <div class="polaroid-card polaroid-7" data-rotate="-17">
+      <img src="assets/images/outfits/outfit-07.jpg" alt="Fashion outfit style 7" class="polaroid-card__image"
+        loading="lazy" onerror="this.style.background='var(--cream)';">
+    </div>
+    <div class="polaroid-card polaroid-8" data-rotate="11">
+      <img src="assets/images/outfits/outfit-08.jpg" alt="Fashion outfit style 8" class="polaroid-card__image"
+        loading="lazy" onerror="this.style.background='var(--cream)';">
+    </div>
+    <div class="polaroid-card polaroid-9" data-rotate="-7">
+      <img src="assets/images/outfits/outfit-09.jpg" alt="Fashion outfit style 9" class="polaroid-card__image"
+        loading="lazy" onerror="this.style.background='var(--cream)';">
+    </div>
+    <div class="polaroid-card polaroid-10" data-rotate="13">
+      <img src="assets/images/outfits/outfit-10.jpg" alt="Fashion outfit style 10" class="polaroid-card__image"
+        loading="lazy" onerror="this.style.background='var(--cream)';">
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- HOW IT WORKS                                -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="how-it-works__header">
+      <p class="how-it-works__label reveal">SIMPLE PROCESS</p>
+      <h2 class="how-it-works__title section-headline">HOW VYBE WORKS</h2>
+    </div>
+
+    <div class="how-it-works__grid">
+      <!-- Step 1 -->
+      <div class="how-it-works__step reveal">
+        <div class="how-it-works__step-number">01</div>
+        <h3 class="how-it-works__step-title">Build Your Profile</h3>
+        <p class="how-it-works__step-desc">
+          Enter your style preferences, size, and measurements.
+          VYBE creates your personalised fashion intelligence.
+        </p>
+      </div>
+
+      <div class="how-it-works__arrow">→</div>
+
+      <!-- Step 2 -->
+      <div class="how-it-works__step reveal" data-delay="0.1">
+        <div class="how-it-works__step-number">02</div>
+        <h3 class="how-it-works__step-title">Try Any Outfit</h3>
+        <p class="how-it-works__step-desc">
+          Paste a URL from any fashion website. AI renders
+          the clothing with precise fit and style analysis.
+        </p>
+      </div>
+
+      <div class="how-it-works__arrow">→</div>
+
+      <!-- Step 3 -->
+      <div class="how-it-works__step reveal" data-delay="0.2">
+        <div class="how-it-works__step-number">03</div>
+        <h3 class="how-it-works__step-title">Get Fit Insights</h3>
+        <p class="how-it-works__step-desc">
+          Detailed pros and cons. Will it fit your shoulders?
+          Right length? Smart analysis before every purchase.
+        </p>
+      </div>
+
+      <div class="how-it-works__arrow">→</div>
+
+      <!-- Step 4 -->
+      <div class="how-it-works__step reveal" data-delay="0.3">
+        <div class="how-it-works__step-number">04</div>
+        <h3 class="how-it-works__step-title">Style with AI</h3>
+        <p class="how-it-works__step-desc">
+          Upload your full wardrobe. AI generates complete
+          outfits for any occasion in seconds.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- DIGITAL WARDROBE                            -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="wardrobe" id="wardrobe">
+    <div class="wardrobe__grid">
+      <!-- Left Column -->
+      <div class="wardrobe__content">
+        <span class="wardrobe__label section-headline">PERSONALITY TWO</span>
+        <h2 class="wardrobe__title section-headline">
+          <span>YOUR DIGITAL</span>
+          <span>WARDROBE</span>
+        </h2>
+        <p class="wardrobe__desc reveal">
+          Every piece of clothing you own, stored permanently in your digital closet.
+          AI analyzes your collection and generates complete outfits for any occasion —
+          from Monday meetings to weekend brunches.
+        </p>
+
+        <div class="wardrobe__features reveal">
+          <div class="wardrobe__feature">
+            <div class="wardrobe__feature-icon">👗</div>
+            <div>
+              <h4 class="wardrobe__feature-title">Permanent Storage</h4>
+              <p class="wardrobe__feature-desc">Every item catalogued, tagged, and stored in your personal fashion vault
+                forever.</p>
+            </div>
+          </div>
+          <div class="wardrobe__feature">
+            <div class="wardrobe__feature-icon">✨</div>
+            <div>
+              <h4 class="wardrobe__feature-title">AI Outfit Generator</h4>
+              <p class="wardrobe__feature-desc">AI creates fresh outfit combinations from your existing wardrobe daily.
+              </p>
+            </div>
+          </div>
+          <div class="wardrobe__feature">
+            <div class="wardrobe__feature-icon">📅</div>
+            <div>
+              <h4 class="wardrobe__feature-title">Weekly Planner</h4>
+              <p class="wardrobe__feature-desc">Plan your week's outfits in advance. Never stress about what to wear.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Visual Grid -->
+      <div class="wardrobe__visual reveal">
+        <!-- Featured item -->
+        <div class="wardrobe__item wardrobe__item--featured">
+          <img src="assets/images/wardrobe/item-01.jpg" alt="Featured wardrobe item — AI styled jacket"
+            class="wardrobe__item-image" loading="lazy"
+            onerror="this.style.background='linear-gradient(135deg, var(--purple-tint), var(--gold-light))';">
+          <span class="badge">AI Styled ✦</span>
+        </div>
+
+        <!-- Standard items -->
+        <div class="wardrobe__item wardrobe__item--standard">
+          <img src="assets/images/wardrobe/item-02.jpg" alt="Wardrobe item — casual outfit" class="wardrobe__item-image"
+            loading="lazy" onerror="this.style.background='var(--cream)';">
+        </div>
+
+        <div class="wardrobe__item wardrobe__item--standard">
+          <img src="assets/images/wardrobe/item-03.jpg" alt="Wardrobe item — evening dress" class="wardrobe__item-image"
+            loading="lazy" onerror="this.style.background='var(--off-white)';">
+        </div>
+
+        <div class="wardrobe__item wardrobe__item--standard">
+          <img src="assets/images/wardrobe/item-04.jpg" alt="Wardrobe item — street style" class="wardrobe__item-image"
+            loading="lazy" onerror="this.style.background='var(--cream)';">
+        </div>
+
+        <div class="wardrobe__item wardrobe__item--standard">
+          <img src="assets/images/wardrobe/item-05.jpg" alt="Wardrobe item — accessories" class="wardrobe__item-image"
+            loading="lazy" onerror="this.style.background='var(--off-white)';">
+        </div>
+
+        <!-- Add item placeholder -->
+        <div class="wardrobe__add">
+          <span class="wardrobe__add-icon">+</span>
+          <span class="wardrobe__add-text">Add Item</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- COMPETITOR CALLOUT                          -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="competitor" id="competitor">
+    <div class="competitor__watermark">VYBE</div>
+
+    <h2 class="competitor__title section-headline">
+      OTHERS SHOW YOU CLOTHES.<br>
+      VYBE SHOWS YOU<br>
+      YOU IN THEM.
+    </h2>
+
+    <p class="competitor__subtitle reveal">
+      No competitor offers personalized fit intelligence +
+      brand-independent try-on + AI wardrobe in one platform.
+    </p>
+
+    <div class="competitor__chips reveal">
+      <span class="competitor__chip">Doji ✗ Fit Prediction</span>
+      <span class="competitor__chip">Zalando ✗ All Brands</span>
+      <span class="competitor__chip">Snapchat ✗ Wardrobe</span>
+      <span class="competitor__chip">Fits App ✗ Avatar</span>
+      <span class="competitor__chip">Glance AI ✗ Try-On</span>
+      <span class="competitor__chip competitor__chip--vybe">VYBE ✓ Everything</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- POLL + WAITLIST + FEEDBACK                  -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="poll-section" id="poll">
+    <div class="poll-section__inner">
+      <!-- Header -->
+      <div class="poll-section__header">
+        <p class="poll-section__label reveal">EARLY ACCESS & COMMUNITY POLL</p>
+        <h2 class="poll-section__title section-headline">SHAPE VYBE WITH US</h2>
+        <p class="poll-section__sub reveal">
+          Your voice matters. Help us build the perfect fashion intelligence
+          platform by sharing your thoughts below.
+        </p>
+      </div>
+
+      <!-- Poll Question 1 -->
+      <div class="poll-group reveal" data-question="idea-validation" id="poll-q1">
+        <p class="poll-group__label">Do you like this idea?</p>
+        <div class="poll-group__options">
+          <div class="poll-option" data-value="yes-take-money" data-percent="74">
+            <div class="poll-fill"></div>
+            <div class="poll-radio">
+              <div class="poll-dot"></div>
+            </div>
+            <span class="poll-option__label">Yes — take my money now</span>
+            <span class="poll-option__percent">74%</span>
+          </div>
+          <div class="poll-option" data-value="interesting" data-percent="19">
+            <div class="poll-fill"></div>
+            <div class="poll-radio">
+              <div class="poll-dot"></div>
+            </div>
+            <span class="poll-option__label">Looks interesting, want to see more</span>
+            <span class="poll-option__percent">19%</span>
+          </div>
+          <div class="poll-option" data-value="not-sure" data-percent="7">
+            <div class="poll-fill"></div>
+            <div class="poll-radio">
+              <div class="poll-dot"></div>
+            </div>
+            <span class="poll-option__label">Not sure yet</span>
+            <span class="poll-option__percent">7%</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Poll Question 2 -->
+      <div class="poll-group reveal" data-question="feature-priority" id="poll-q2">
+        <p class="poll-group__label">Which feature excites you most?</p>
+        <div class="poll-group__options">
+          <div class="poll-option" data-value="personalized-model" data-percent="48">
+            <div class="poll-fill"></div>
+            <div class="poll-radio">
+              <div class="poll-dot"></div>
+            </div>
+            <span class="poll-option__label">Personalized AI model in my exact size</span>
+            <span class="poll-option__percent">48%</span>
+          </div>
+          <div class="poll-option" data-value="url-tryon" data-percent="31">
+            <div class="poll-fill"></div>
+            <div class="poll-radio">
+              <div class="poll-dot"></div>
+            </div>
+            <span class="poll-option__label">Try any outfit from any website via URL</span>
+            <span class="poll-option__percent">31%</span>
+          </div>
+          <div class="poll-option" data-value="ai-wardrobe" data-percent="21">
+            <div class="poll-fill"></div>
+            <div class="poll-radio">
+              <div class="poll-dot"></div>
+            </div>
+            <span class="poll-option__label">AI wardrobe and outfit generator</span>
+            <span class="poll-option__percent">21%</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Poll Question 3 -->
+      <div class="poll-group reveal" data-question="pain-point" id="poll-q3">
+        <p class="poll-group__label">How often do you struggle with online fit?</p>
+        <div class="poll-group__options">
+          <div class="poll-option" data-value="every-time" data-percent="62">
+            <div class="poll-fill"></div>
+            <div class="poll-radio">
+              <div class="poll-dot"></div>
+            </div>
+            <span class="poll-option__label">Every single time I shop online</span>
+            <span class="poll-option__percent">62%</span>
+          </div>
+          <div class="poll-option" data-value="often" data-percent="28">
+            <div class="poll-fill"></div>
+            <div class="poll-radio">
+              <div class="poll-dot"></div>
+            </div>
+            <span class="poll-option__label">Often — returned items because of fit</span>
+            <span class="poll-option__percent">28%</span>
+          </div>
+          <div class="poll-option" data-value="occasionally" data-percent="10">
+            <div class="poll-fill"></div>
+            <div class="poll-radio">
+              <div class="poll-dot"></div>
+            </div>
+            <span class="poll-option__label">Occasionally</span>
+            <span class="poll-option__percent">10%</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Divider -->
+      <div class="divider"></div>
+
+      <!-- Waitlist Signup -->
+      <div class="waitlist reveal" id="waitlist">
+        <p class="waitlist__label">Join the Waitlist — Be First</p>
+        <form class="waitlist__form" id="waitlist-form">
+          <input type="email" class="waitlist__input" id="waitlist-email" placeholder="Enter your email address"
+            aria-label="Email address for waitlist" required>
+          <button type="submit" class="waitlist__btn" id="waitlist-btn">Sign Up →</button>
+        </form>
+        <p class="confirm-msg" id="waitlist-confirm">✓ You're on the list. We'll reach out before anyone else.</p>
+      </div>
+
+      <!-- Divider -->
+      <div class="divider"></div>
+
+      <!-- Feedback -->
+      <div class="feedback reveal" id="feedback">
+        <p class="feedback__label">Your Suggestions & Feedback</p>
+        <form id="feedback-form">
+          <textarea class="feedback__textarea" id="feedback-text"
+            placeholder="What would make VYBE perfect for you? Any ideas, features, or thoughts..." maxlength="1000"
+            aria-label="Your feedback and suggestions"></textarea>
+          <div class="feedback__footer">
+            <span class="feedback__counter" id="feedback-counter">0 / 1000</span>
+            <button type="submit" class="feedback__btn" id="feedback-btn">Send Feedback →</button>
+          </div>
+        </form>
+        <p class="confirm-msg" id="feedback-confirm">✓ Thank you — your feedback shapes what we build.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- BOTTOM MARQUEE STRIP                        -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="marquee marquee--reverse" id="marquee-bottom">
+    <div class="marquee__inner">
+      <div class="marquee__track">
+        <span class="marquee__item">VYBE</span>
+        <span class="marquee__star">✦</span>
+        <span class="marquee__item">COMING SOON</span>
+        <span class="marquee__star">✦</span>
+        <span class="marquee__item">JOIN THE WAITLIST</span>
+        <span class="marquee__star">✦</span>
+        <span class="marquee__item">DRESS YOUR REALITY</span>
+        <span class="marquee__star">✦</span>
+        <!-- Duplicate for seamless loop -->
+        <span class="marquee__item">VYBE</span>
+        <span class="marquee__star">✦</span>
+        <span class="marquee__item">COMING SOON</span>
+        <span class="marquee__star">✦</span>
+        <span class="marquee__item">JOIN THE WAITLIST</span>
+        <span class="marquee__star">✦</span>
+        <span class="marquee__item">DRESS YOUR REALITY</span>
+        <span class="marquee__star">✦</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- FOOTER                                      -->
+  <!-- ═══════════════════════════════════════════ -->
+  <footer class="footer" id="footer">
+    <span class="footer__logo">VYBE</span>
+    <span class="footer__tagline">Dress Your Reality · Coming 2025</span>
+    <span class="footer__copy">© 2025 VYBE · Pre-Launch</span>
+  </footer>
+
+  <!-- GSAP (loaded before module script to guarantee availability) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+  <!-- JavaScript Modules -->
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

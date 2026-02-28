@@ -1,0 +1,275 @@
+/* ═══════════════════════════════════════════
+   VYBE — Responsive Breakpoints
+   Mobile-first responsive adjustments
+   ═══════════════════════════════════════════ */
+
+/* ── Tablet (max-width: 1024px) ── */
+@media (max-width: 1024px) {
+    :root {
+        --section-padding: 80px 32px;
+    }
+
+    /* How It Works: stack steps */
+    .how-it-works__grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+    }
+
+    .how-it-works__arrow {
+        display: none;
+    }
+
+    /* Wardrobe: stack columns */
+    .wardrobe__grid {
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+
+    /* Style cards positioning */
+    .style-cards__grid {
+        min-height: 480px;
+    }
+
+    .style-card--1 {
+        width: 160px;
+    }
+
+    .style-card--2 {
+        width: 190px;
+    }
+
+    .style-card--3 {
+        width: 240px;
+    }
+
+    .style-card--4 {
+        width: 160px;
+        right: 100px;
+    }
+
+    .style-card--5 {
+        width: 180px;
+    }
+}
+
+/* ── Mobile (max-width: 768px) ── */
+@media (max-width: 768px) {
+    :root {
+        --section-padding: 64px 20px;
+    }
+
+    /* Nav */
+    .nav {
+        padding: 0 20px;
+    }
+
+    .nav__links {
+        display: none;
+    }
+
+    .nav__hamburger {
+        display: flex;
+    }
+
+    /* Hero */
+    .hero__headline {
+        top: 40px;
+        left: 20px;
+    }
+
+    .hero__floating-text {
+        display: none;
+    }
+
+    .hero__bottom-text {
+        bottom: 100px;
+        left: 20px;
+        font-size: 10px;
+    }
+
+    .hero__frosted {
+        font-size: clamp(48px, 15vw, 100px);
+        padding: 12px 20px;
+    }
+
+    .hero__cards {
+        display: none;
+    }
+
+    .hero__watermark {
+        font-size: clamp(120px, 25vw, 200px);
+    }
+
+    /* Marquee */
+    .marquee__item {
+        font-size: 12px;
+        letter-spacing: 3px;
+    }
+
+    /* Style Cards */
+    .style-cards__inner {
+        padding: 48px 20px;
+    }
+
+    .style-cards__grid {
+        min-height: auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+        position: relative;
+    }
+
+    .style-card {
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        right: auto !important;
+        transform: none !important;
+        width: 100% !important;
+        aspect-ratio: 3/4;
+    }
+
+    .style-card--3 {
+        grid-column: span 2;
+        aspect-ratio: 2/3;
+    }
+
+    .style-cards__badge {
+        display: none;
+    }
+
+    .style-cards__emoji-left,
+    .style-cards__emoji-right {
+        display: none;
+    }
+
+    /* Polaroids */
+    .polaroids {
+        padding: 64px 20px;
+        min-height: auto;
+    }
+
+    .polaroids__content {
+        max-width: 100%;
+        margin-bottom: 40px;
+    }
+
+    .polaroid-card {
+        position: relative !important;
+        top: auto !important;
+        right: auto !important;
+        transform: none !important;
+        width: calc(50% - 6px) !important;
+        display: inline-block;
+        margin: 4px;
+    }
+
+    /* How It Works */
+    .how-it-works__grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .how-it-works__step {
+        padding: 32px 24px;
+    }
+
+    /* Wardrobe */
+    .wardrobe__visual {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .wardrobe__item--featured {
+        grid-column: span 2;
+    }
+
+    /* Competitor */
+    .competitor {
+        padding: 64px 20px;
+    }
+
+    .competitor__chips {
+        gap: 8px;
+    }
+
+    .competitor__chip {
+        font-size: 11px;
+        padding: 8px 16px;
+    }
+
+    /* Poll */
+    .poll-section {
+        padding: 64px 20px;
+    }
+
+    .waitlist__form {
+        flex-direction: column;
+    }
+
+    .waitlist__btn {
+        padding: 16px;
+        width: 100%;
+    }
+
+    /* Footer */
+    .footer {
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+        padding: 32px 20px;
+    }
+}
+
+/* ── Small Mobile (max-width: 480px) ── */
+@media (max-width: 480px) {
+    .hero__headline {
+        top: 30px;
+        left: 16px;
+    }
+
+    .hero__bottom-text {
+        display: none;
+    }
+
+    .hero__frosted {
+        font-size: clamp(36px, 12vw, 64px);
+        letter-spacing: 4px;
+    }
+
+    .polaroid-card {
+        width: 100% !important;
+    }
+
+    .style-cards__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .style-card--3 {
+        grid-column: span 1;
+    }
+
+    .poll-option {
+        padding: 14px 16px;
+    }
+
+    .poll-option__label {
+        font-size: 12px;
+    }
+}
+
+/* ── Hide cursor on touch devices ── */
+@media (hover: none) and (pointer: coarse) {
+
+    #cursor,
+    #cursor-ring {
+        display: none !important;
+    }
+
+    body {
+        cursor: auto !important;
+    }
+
+    * {
+        cursor: auto !important;
+    }
+}

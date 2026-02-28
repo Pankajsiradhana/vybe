@@ -1,0 +1,160 @@
+/* ═══════════════════════════════════════════
+   VYBE — Navigation
+   Fixed nav with glass morphism
+   ═══════════════════════════════════════════ */
+
+.nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: var(--nav-height);
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(226, 221, 216, 0.5);
+    padding: 0 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    transition: box-shadow 0.3s ease;
+}
+
+.nav.scrolled {
+    box-shadow: 0 4px 32px rgba(0, 0, 0, 0.08);
+}
+
+/* ── Logo ── */
+.nav__logo {
+    font-family: var(--font-display);
+    font-size: 28px;
+    letter-spacing: 10px;
+    color: var(--black);
+    cursor: none;
+}
+
+/* ── Links (center) ── */
+.nav__links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav__link {
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--black);
+    transition: color 0.2s ease;
+    cursor: none;
+    position: relative;
+}
+
+.nav__link::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: var(--purple);
+    transition: width 0.3s ease;
+}
+
+.nav__link:hover {
+    color: var(--purple);
+}
+
+.nav__link:hover::after {
+    width: 100%;
+}
+
+/* ── CTA Button ── */
+.nav__cta {
+    background: var(--black);
+    color: var(--white);
+    padding: 12px 28px;
+    border-radius: 0;
+    font-family: var(--font-body);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    border: none;
+    transition: background 0.3s ease;
+    cursor: none;
+}
+
+.nav__cta:hover {
+    background: var(--purple);
+}
+
+/* ── Hamburger ── */
+.nav__hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: none;
+    padding: 8px;
+    z-index: 1002;
+}
+
+.nav__hamburger span {
+    display: block;
+    width: 24px;
+    height: 1.5px;
+    background: var(--black);
+    transition: all 0.3s ease;
+}
+
+.nav__hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(4px, 4px);
+    background: var(--white);
+}
+
+.nav__hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.nav__hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+    background: var(--white);
+}
+
+/* ── Mobile Overlay ── */
+.nav__overlay {
+    position: fixed;
+    inset: 0;
+    background: var(--dark);
+    z-index: 1001;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+}
+
+.nav__overlay.open {
+    opacity: 1;
+    pointer-events: all;
+}
+
+.nav__overlay-link {
+    font-family: var(--font-display);
+    font-size: 48px;
+    letter-spacing: 4px;
+    color: var(--white);
+    transition: color 0.2s ease;
+    cursor: none;
+}
+
+.nav__overlay-link:hover {
+    color: var(--purple);
+}

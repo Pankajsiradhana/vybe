@@ -1,0 +1,229 @@
+/* ═══════════════════════════════════════════
+   VYBE — Hero Section (WISE Brand Style)
+   Full-bleed editorial with massive typography
+   ═══════════════════════════════════════════ */
+
+.hero {
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+    padding-top: var(--nav-height);
+    background: linear-gradient(160deg, #EDE8E0 0%, #F0ECE4 40%, #E8F0F8 100%);
+}
+
+/* ── Background Image ── */
+.hero__bg {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+}
+
+.hero__bg::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right,
+            rgba(237, 232, 224, 0.85) 0%,
+            rgba(237, 232, 224, 0.4) 40%,
+            rgba(237, 232, 224, 0.1) 70%,
+            transparent 100%);
+}
+
+/* ── Background Watermark ── */
+.hero__watermark {
+    position: absolute;
+    z-index: 1;
+    font-family: var(--font-display);
+    font-size: clamp(200px, 25vw, 380px);
+    color: rgba(13, 13, 13, 0.04);
+    bottom: -40px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    letter-spacing: 20px;
+    pointer-events: none;
+    line-height: 1;
+}
+
+/* ── Main Headline (top-left) ── */
+.hero__headline {
+    position: absolute;
+    top: 80px;
+    left: 48px;
+    z-index: 2;
+}
+
+.hero__headline-word {
+    display: block;
+    font-family: var(--font-display);
+    font-size: var(--display-xl);
+    line-height: 0.88;
+    color: var(--black);
+    overflow: hidden;
+}
+
+.hero__headline-word span {
+    display: block;
+}
+
+.hero__headline-word--gradient span {
+    background: linear-gradient(135deg, var(--purple), var(--gold));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* ── Floating Text (top-right) ── */
+.hero__floating-text {
+    position: absolute;
+    top: 100px;
+    right: 48px;
+    max-width: 240px;
+    z-index: 2;
+}
+
+.hero__caption {
+    font-family: var(--font-body);
+    font-size: 11px;
+    color: #666;
+    line-height: 1.8;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.hero__play-btn {
+    margin-top: 24px;
+}
+
+/* ── Bottom-Left Text ── */
+.hero__bottom-text {
+    position: absolute;
+    bottom: 120px;
+    left: 48px;
+    z-index: 2;
+    font-family: var(--font-body);
+    font-size: 11px;
+    color: rgba(13, 13, 13, 0.5);
+    line-height: 1.9;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    max-width: 340px;
+}
+
+/* ── Frosted Glass Letters ── */
+.hero__frosted {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 3;
+    font-family: var(--font-display);
+    font-size: clamp(80px, 12vw, 160px);
+    letter-spacing: 8px;
+    color: transparent;
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.4);
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 12px 48px;
+    text-align: center;
+    line-height: 1;
+}
+
+/* ── Floating Cards (right side) ── */
+.hero__cards {
+    position: absolute;
+    top: 200px;
+    right: 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.hero__card {
+    width: 120px;
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 12px;
+    padding: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    overflow: hidden;
+}
+
+.hero__card-image {
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: 8px;
+    object-fit: cover;
+    background: var(--off-white);
+}
+
+/* ── Scroll Indicator ── */
+.hero__scroll {
+    position: absolute;
+    bottom: 32px;
+    left: 50%;
+    z-index: 4;
+    font-family: var(--font-body);
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: rgba(13, 13, 13, 0.4);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    animation: scrollBounce 1.5s ease-in-out infinite;
+}
+
+.hero__scroll-arrow {
+    font-size: 18px;
+}
+
+/* ── Video Modal ── */
+.video-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    background: rgba(0, 0, 0, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+}
+
+.video-modal.open {
+    opacity: 1;
+    pointer-events: all;
+}
+
+.video-modal__close {
+    position: absolute;
+    top: 32px;
+    right: 32px;
+    color: var(--white);
+    font-size: 32px;
+    cursor: none;
+    z-index: 2001;
+}
+
+.video-modal__content {
+    width: 80%;
+    max-width: 800px;
+    aspect-ratio: 16/9;
+    background: var(--dark);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--muted);
+    font-size: 14px;
+    font-family: var(--font-body);
+}

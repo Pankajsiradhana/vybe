@@ -1,0 +1,83 @@
+/* ═══════════════════════════════════════════
+   VYBE — How It Works Section
+   Dark background with numbered step cards
+   ═══════════════════════════════════════════ */
+
+.how-it-works {
+    background: var(--dark);
+    color: var(--white);
+    padding: var(--section-padding);
+}
+
+.how-it-works__header {
+    text-align: center;
+    margin-bottom: 72px;
+}
+
+.how-it-works__label {
+    font-family: var(--font-body);
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+}
+
+.how-it-works__title {
+    font-family: var(--font-display);
+    font-size: var(--display-md);
+    color: var(--white);
+    letter-spacing: 2px;
+}
+
+/* ── Steps Grid ── */
+.how-it-works__grid {
+    display: grid;
+    grid-template-columns: 1fr 48px 1fr 48px 1fr 48px 1fr;
+    align-items: center;
+    gap: 0;
+}
+
+/* ── Step Card ── */
+.how-it-works__step {
+    background: var(--dark-card);
+    border: 1px solid #2A2A2A;
+    border-radius: 16px;
+    padding: 44px 32px;
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.how-it-works__step:hover {
+    border-color: var(--purple);
+    transform: translateY(-8px);
+}
+
+.how-it-works__step-number {
+    font-family: var(--font-display);
+    font-size: 56px;
+    color: var(--purple);
+    line-height: 1;
+}
+
+.how-it-works__step-title {
+    font-family: var(--font-body);
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--white);
+    margin: 16px 0 12px;
+}
+
+.how-it-works__step-desc {
+    font-family: var(--font-body);
+    font-size: 12px;
+    color: #666;
+    line-height: 1.9;
+}
+
+/* ── Arrow ── */
+.how-it-works__arrow {
+    color: #333;
+    font-size: 28px;
+    text-align: center;
+}

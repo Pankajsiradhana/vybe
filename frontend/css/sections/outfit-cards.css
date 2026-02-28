@@ -1,0 +1,265 @@
+/* ═══════════════════════════════════════════
+   VYBE — Style Cards (DeepStyle Reference)
+   Yellow border frame with colorful cards
+   ═══════════════════════════════════════════ */
+
+.style-cards {
+    background: var(--yellow);
+    padding: 16px;
+}
+
+.style-cards__inner {
+    background: var(--white);
+    padding: 80px 48px;
+    position: relative;
+}
+
+/* ── Section Header ── */
+.style-cards__header {
+    text-align: center;
+    margin-bottom: 56px;
+    position: relative;
+}
+
+.style-cards__emoji-left {
+    position: absolute;
+    left: -20px;
+    top: -10px;
+    font-size: 28px;
+    animation: rotateInfinite 8s linear infinite;
+}
+
+.style-cards__emoji-right {
+    position: absolute;
+    right: -20px;
+    top: -10px;
+    font-size: 20px;
+}
+
+.style-cards__title {
+    font-family: var(--font-body);
+    font-weight: 700;
+    font-size: clamp(32px, 5vw, 56px);
+    color: var(--black);
+    line-height: 1.1;
+}
+
+.style-cards__subtitle {
+    font-family: var(--font-body);
+    font-size: 13px;
+    color: var(--muted);
+    font-style: italic;
+    margin-top: 12px;
+}
+
+/* ── Cards Layout ── */
+.style-cards__grid {
+    position: relative;
+    min-height: 600px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.style-card {
+    position: absolute;
+    border-radius: var(--card-radius);
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+    transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+        z-index 0s;
+    cursor: none;
+}
+
+.style-card:hover {
+    transform: scale(1.06) rotate(0deg) !important;
+    z-index: 10;
+}
+
+.style-card__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.style-card__image-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-body);
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.6);
+    text-align: center;
+    padding: 16px;
+}
+
+.style-card__label {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.6));
+    padding: 40px 16px 20px;
+}
+
+.style-card__label h3 {
+    font-family: var(--font-display);
+    font-size: 20px;
+    letter-spacing: 3px;
+    color: var(--white);
+}
+
+.style-card__label p {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.7);
+    margin-top: 4px;
+}
+
+/* ── Individual Card Positions ── */
+.style-card--1 {
+    top: 20px;
+    left: 0;
+    width: 200px;
+    aspect-ratio: 3/4;
+    background: var(--orange);
+    transform: rotate(-3deg);
+}
+
+.style-card--2 {
+    top: 0;
+    left: 220px;
+    width: 240px;
+    aspect-ratio: 3/4;
+    background: var(--blue-card);
+    transform: rotate(2deg);
+}
+
+.style-card--3 {
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 300px;
+    aspect-ratio: 2/3;
+    background: var(--purple);
+    z-index: 2;
+}
+
+.style-card--4 {
+    top: 0;
+    right: 220px;
+    width: 200px;
+    aspect-ratio: 3/4;
+    background: var(--teal);
+    transform: rotate(-2deg);
+}
+
+.style-card--5 {
+    top: 20px;
+    right: 0;
+    width: 220px;
+    aspect-ratio: 3/4;
+    background: var(--pink);
+    transform: rotate(3deg);
+}
+
+/* ── Decorative Stickers ── */
+.style-cards__sticker {
+    position: absolute;
+    pointer-events: none;
+    z-index: 3;
+}
+
+.style-cards__sticker--star {
+    color: var(--black);
+    font-size: 24px;
+    animation: pulseScale 2s ease-in-out infinite;
+}
+
+.style-cards__sticker--star-top {
+    top: -16px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* ── Rotating Badge ── */
+.style-cards__badge {
+    position: absolute;
+    bottom: 40px;
+    right: 40px;
+    width: 80px;
+    height: 80px;
+    z-index: 4;
+}
+
+.style-cards__badge-circle {
+    width: 100%;
+    height: 100%;
+    border: 1.5px solid var(--black);
+    border-radius: 50%;
+    position: relative;
+    animation: circularRotate 10s linear infinite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.style-cards__badge-text {
+    position: absolute;
+    inset: 0;
+}
+
+.style-cards__badge-text text {
+    font-family: var(--font-body);
+    font-size: 8px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    fill: var(--black);
+}
+
+.style-cards__badge-arrow {
+    font-size: 14px;
+    color: var(--black);
+    position: absolute;
+}
+
+/* ── Bottom Quote ── */
+.style-cards__quote {
+    max-width: 480px;
+    margin: 60px auto 0;
+    text-align: center;
+    position: relative;
+}
+
+.style-cards__quote-mark {
+    font-size: 48px;
+    color: var(--border);
+    line-height: 1;
+    font-family: var(--font-accent);
+}
+
+.style-cards__quote-text {
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-style: italic;
+    color: var(--muted);
+    line-height: 1.8;
+    margin: 8px 0;
+}
+
+.style-cards__quote-author {
+    font-family: var(--font-body);
+    font-size: 11px;
+    color: var(--border);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* ── Explore More Button ── */
+.style-cards__cta {
+    text-align: center;
+    margin-top: 40px;
+}

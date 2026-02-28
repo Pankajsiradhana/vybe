@@ -1,0 +1,200 @@
+/* ═══════════════════════════════════════════
+   VYBE — Shared Components
+   Buttons, badges, pills, cards shared styles
+   ═══════════════════════════════════════════ */
+
+/* ── Primary Button ── */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-body);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    padding: 16px 40px;
+    border: none;
+    border-radius: var(--btn-radius);
+    transition: all 0.3s var(--ease-out);
+    position: relative;
+    overflow: hidden;
+    cursor: none;
+}
+
+.btn--primary {
+    background: var(--black);
+    color: var(--white);
+}
+
+.btn--primary:hover {
+    background: var(--purple);
+    transform: translateY(-2px);
+}
+
+.btn--purple {
+    background: var(--purple);
+    color: var(--white);
+}
+
+.btn--purple:hover {
+    background: var(--gold);
+}
+
+.btn--outline {
+    background: transparent;
+    border: 1.5px solid var(--black);
+    color: var(--black);
+    padding: 14px 28px;
+}
+
+.btn--outline:hover {
+    background: var(--black);
+    color: var(--white);
+}
+
+.btn--outline-light {
+    background: transparent;
+    border: 1px solid #333;
+    color: #666;
+    padding: 12px 32px;
+}
+
+.btn--outline-light:hover {
+    border-color: var(--purple);
+    color: var(--white);
+}
+
+/* ── Pill Badge ── */
+.pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 20px;
+    border-radius: 100px;
+    font-family: var(--font-body);
+    font-size: 12px;
+    transition: all 0.3s ease;
+}
+
+.pill--dark {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.pill--highlight {
+    background: var(--white);
+    color: var(--purple);
+    font-weight: 600;
+    padding: 12px 28px;
+}
+
+/* ── Play Button ── */
+.play-btn {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: none;
+    transition: all 0.3s ease;
+}
+
+.play-btn__circle {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--black);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    font-size: 14px;
+    transition: background 0.3s ease;
+}
+
+.play-btn:hover .play-btn__circle {
+    background: var(--purple);
+}
+
+.play-btn__text {
+    font-family: var(--font-body);
+    font-size: 12px;
+    color: var(--black);
+}
+
+/* ── Badge (AI Styled) ── */
+.badge {
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+    background: var(--black);
+    color: var(--white);
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-family: var(--font-body);
+    font-weight: 500;
+}
+
+/* ── Section Header ── */
+.section-header {
+    text-align: center;
+    margin-bottom: 72px;
+}
+
+.section-header__label {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.section-header__title {
+    font-family: var(--font-display);
+    font-size: var(--display-md);
+    line-height: 1;
+    letter-spacing: 2px;
+}
+
+.section-header__sub {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 16px;
+    line-height: 1.8;
+}
+
+/* ── Divider ── */
+.divider {
+    height: 1px;
+    background: #222;
+    margin: 56px 0;
+}
+
+/* ── Icon Box ── */
+.icon-box {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--purple), var(--gold));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+/* ── Confirmation Message ── */
+.confirm-msg {
+    display: none;
+    font-size: 12px;
+    color: #555;
+    margin-top: 12px;
+    font-family: var(--font-body);
+}
+
+.confirm-msg.show {
+    display: block;
+}

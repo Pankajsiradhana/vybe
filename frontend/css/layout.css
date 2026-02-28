@@ -1,0 +1,158 @@
+/* ═══════════════════════════════════════════
+   VYBE — Layout Utilities
+   Grid, flex, spacing, and layout helpers
+   ═══════════════════════════════════════════ */
+
+/* ── Section Base ── */
+.section {
+    padding: var(--section-padding);
+    position: relative;
+    overflow: hidden;
+}
+
+.section--dark {
+    background: var(--dark);
+    color: var(--white);
+}
+
+.section--black {
+    background: var(--black);
+    color: var(--white);
+}
+
+.section--offwhite {
+    background: var(--off-white);
+}
+
+.section--white {
+    background: var(--white);
+}
+
+/* ── Container ── */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.container--narrow {
+    max-width: 900px;
+}
+
+.container--wide {
+    max-width: 1400px;
+}
+
+/* ── Flex Utilities ── */
+.flex {
+    display: flex;
+}
+
+.flex-col {
+    display: flex;
+    flex-direction: column;
+}
+
+.flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.flex-between {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
+/* ── Grid Utilities ── */
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+/* ── Spacing ── */
+.gap-sm {
+    gap: 8px;
+}
+
+.gap-md {
+    gap: 16px;
+}
+
+.gap-lg {
+    gap: 24px;
+}
+
+.gap-xl {
+    gap: 48px;
+}
+
+.mt-sm {
+    margin-top: 12px;
+}
+
+.mt-md {
+    margin-top: 24px;
+}
+
+.mt-lg {
+    margin-top: 40px;
+}
+
+.mt-xl {
+    margin-top: 72px;
+}
+
+.mb-sm {
+    margin-bottom: 12px;
+}
+
+.mb-md {
+    margin-bottom: 24px;
+}
+
+.mb-lg {
+    margin-bottom: 48px;
+}
+
+/* ── Text Alignment ── */
+.text-center {
+    text-align: center;
+}
+
+.text-left {
+    text-align: left;
+}
+
+.text-right {
+    text-align: right;
+}
+
+/* ── Visibility ── */
+.hidden {
+    display: none !important;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}

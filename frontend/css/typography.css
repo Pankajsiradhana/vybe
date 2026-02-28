@@ -1,0 +1,148 @@
+/* ═══════════════════════════════════════════
+   VYBE — Typography System
+   Font declarations, sizes, and text utilities
+   ═══════════════════════════════════════════ */
+
+/* ── Display Headings (Bebas Neue) ── */
+.display-xl {
+    font-family: var(--font-display);
+    font-size: var(--display-xl);
+    line-height: 0.88;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.display-lg {
+    font-family: var(--font-display);
+    font-size: var(--display-lg);
+    line-height: 0.95;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.display-md {
+    font-family: var(--font-display);
+    font-size: var(--display-md);
+    line-height: 1;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.display-sm {
+    font-family: var(--font-display);
+    font-size: var(--display-sm);
+    line-height: 1.1;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* ── Body Text (DM Sans) ── */
+body {
+    font-family: var(--font-body);
+    font-size: var(--body-md);
+    font-weight: 400;
+    color: var(--black);
+}
+
+.body-lg {
+    font-size: var(--body-lg);
+    line-height: 1.7;
+}
+
+.body-md {
+    font-size: var(--body-md);
+    line-height: 1.7;
+}
+
+.body-sm {
+    font-size: var(--body-sm);
+    line-height: 1.6;
+}
+
+/* ── Labels & Micro Text ── */
+.label {
+    font-family: var(--font-body);
+    font-size: var(--label);
+    font-weight: 500;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    line-height: 1.4;
+}
+
+.micro {
+    font-family: var(--font-body);
+    font-size: var(--micro);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+/* ── Accent Text (Cormorant Garamond) ── */
+.accent-text {
+    font-family: var(--font-accent);
+    font-style: italic;
+    font-weight: 300;
+}
+
+.accent-quote {
+    font-family: var(--font-accent);
+    font-style: italic;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* ── Section Labels ── */
+.section-label {
+    font-family: var(--font-body);
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--purple);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.section-label::before {
+    content: '';
+    display: inline-block;
+    width: 24px;
+    height: 1px;
+    background: var(--purple);
+}
+
+/* ── Gold Label Variant ── */
+.section-label--gold {
+    color: var(--gold);
+}
+
+.section-label--gold::before {
+    background: var(--gold);
+}
+
+/* ── Text Gradient ── */
+.text-gradient {
+    background: linear-gradient(135deg, var(--purple), var(--gold));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* ── Text Colors ── */
+.text-purple {
+    color: var(--purple);
+}
+
+.text-gold {
+    color: var(--gold);
+}
+
+.text-muted {
+    color: var(--muted);
+}
+
+.text-white {
+    color: var(--white);
+}
