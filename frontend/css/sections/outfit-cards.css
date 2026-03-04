@@ -4,14 +4,16 @@
    ═══════════════════════════════════════════ */
 
 .style-cards {
-    background: var(--yellow);
+    background: var(--white);
     padding: 16px;
 }
 
 .style-cards__inner {
-    background: var(--white);
+    background: var(--off-white);
     padding: 80px 48px;
     position: relative;
+    border-radius: var(--card-radius);
+    overflow: hidden;
 }
 
 /* ── Section Header ── */
@@ -67,11 +69,11 @@
     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
     transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94),
         z-index 0s;
-    cursor: none;
+    cursor: pointer;
 }
 
 .style-card:hover {
-    transform: scale(1.06) rotate(0deg) !important;
+    transform: scale(1.02) !important;
     z-index: 10;
 }
 
@@ -119,51 +121,63 @@
     margin-top: 4px;
 }
 
-/* ── Individual Card Positions ── */
+/* ── Individual Card Base Styles ── */
 .style-card--1 {
-    top: 20px;
-    left: 0;
-    width: 200px;
-    aspect-ratio: 3/4;
-    background: var(--orange);
-    transform: rotate(-3deg);
+    background: var(--purple-light);
 }
 
 .style-card--2 {
-    top: 0;
-    left: 220px;
-    width: 240px;
-    aspect-ratio: 3/4;
-    background: var(--blue-card);
-    transform: rotate(2deg);
+    background: var(--gold-light);
 }
 
 .style-card--3 {
-    top: -20px;
+    background: var(--purple);
+}
+
+.style-card--4 {
+    background: var(--gold);
+}
+
+.style-card--5 {
+    background: var(--purple-tint);
+}
+
+/* ── Individual Card Positions ── */
+.style-card--1 {
+    top: 30px;
+    left: 20px;
+    width: 190px;
+    aspect-ratio: 3/4;
+}
+
+.style-card--2 {
+    top: 10px;
+    left: 230px;
+    width: 220px;
+    aspect-ratio: 3/4;
+}
+
+.style-card--3 {
+    top: -10px;
     left: 50%;
     transform: translateX(-50%);
-    width: 300px;
+    width: 260px;
     aspect-ratio: 2/3;
-    background: var(--purple);
     z-index: 2;
 }
 
 .style-card--4 {
-    top: 0;
-    right: 220px;
-    width: 200px;
+    top: 10px;
+    right: 230px;
+    width: 190px;
     aspect-ratio: 3/4;
-    background: var(--teal);
-    transform: rotate(-2deg);
 }
 
 .style-card--5 {
-    top: 20px;
-    right: 0;
-    width: 220px;
+    top: 30px;
+    right: 20px;
+    width: 200px;
     aspect-ratio: 3/4;
-    background: var(--pink);
-    transform: rotate(3deg);
 }
 
 /* ── Decorative Stickers ── */

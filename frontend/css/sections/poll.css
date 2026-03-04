@@ -77,7 +77,7 @@
     border: 1px solid transparent;
     position: relative;
     overflow: hidden;
-    cursor: none;
+    cursor: pointer;
     transition: background 0.2s ease, border-color 0.2s ease;
 }
 
@@ -129,7 +129,7 @@
     flex: 1;
     position: relative;
     z-index: 1;
-    cursor: none;
+    cursor: pointer;
     transition: color 0.2s ease;
 }
 
@@ -230,7 +230,7 @@
     font-weight: 600;
     letter-spacing: 3px;
     text-transform: uppercase;
-    cursor: none;
+    cursor: pointer;
     transition: background 0.3s ease;
     white-space: nowrap;
 }
@@ -304,7 +304,7 @@
     font-weight: 600;
     letter-spacing: 3px;
     text-transform: uppercase;
-    cursor: none;
+    cursor: pointer;
     transition: all 0.3s ease;
 }
 

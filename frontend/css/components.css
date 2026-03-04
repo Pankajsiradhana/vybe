@@ -19,7 +19,7 @@
     transition: all 0.3s var(--ease-out);
     position: relative;
     overflow: hidden;
-    cursor: none;
+    cursor: pointer;
 }
 
 .btn--primary {
@@ -95,7 +95,7 @@
     display: flex;
     align-items: center;
     gap: 12px;
-    cursor: none;
+    cursor: pointer;
     transition: all 0.3s ease;
 }
 

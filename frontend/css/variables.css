@@ -25,13 +25,13 @@
     --muted: #888888;
     --border: #E2DDD8;
 
-    /* ── Accent Colors (Cards) ── */
-    --yellow: #FFD600;
-    --orange: #F0A96A;
-    --teal: #5BBFAA;
-    --pink: #E87AAB;
-    --blue-card: #7AB5E8;
-    --green-card: #7ABF8A;
+    /* ── Accent Colors (Unified Palette) ── */
+    --accent-1: var(--purple-light);
+    --accent-2: var(--gold-light);
+    --accent-3: #F4F2EE;
+    /* Off-white */
+    --accent-4: #EDE8E0;
+    /* Cream */
 
     /* ── Spacing ── */
     --section-padding: 120px 48px;

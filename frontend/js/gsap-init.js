@@ -23,22 +23,26 @@ export function initGSAP() {
     gsap.registerPlugin(ScrollTrigger);
 
     /**
-     * Global scroll reveal for all elements with .reveal class.
-     * Slides up from 50px with fade in.
+     * Global scroll reveal - DISABLED for Style Cards section
      */
-    gsap.utils.toArray('.reveal').forEach((el) => {
+    gsap.utils.toArray('.reveal:not(#style-cards .reveal)').forEach((el) => {
         gsap.from(el, {
             opacity: 0,
-            y: 50,
-            duration: 0.9,
-            delay: parseFloat(el.dataset.delay) || 0,
-            ease: 'power3.out',
+            y: 30,
+            duration: 0.6,
+            ease: 'power2.out',
             scrollTrigger: {
                 trigger: el,
-                start: 'top 85%',
+                start: 'top 90%',
                 once: true
             }
         });
+    });
+
+    // Directly show style cards reveal elements
+    document.querySelectorAll('#style-cards .reveal').forEach(el => {
+        el.style.opacity = '1';
+        el.style.transform = 'none';
     });
 
     /**

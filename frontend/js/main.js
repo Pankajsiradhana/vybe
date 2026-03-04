@@ -12,13 +12,14 @@ import { initOutfits } from './sections/outfits.js';
 import { initPoll } from './interactions/poll.js';
 import { initWaitlist } from './interactions/waitlist.js';
 import { initFeedback } from './interactions/feedback.js';
+import { initHeroToggle } from './sections/hero-toggle.js';
 
 /**
  * Initialize all VYBE modules when the DOM is fully loaded.
  * Order matters: cursor and GSAP must init before section-specific modules.
  */
 document.addEventListener('DOMContentLoaded', () => {
-  initCursor();
+  // initCursor();
   initGSAP();
   initHero();
   initPolaroids();
@@ -27,6 +28,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initPoll();
   initWaitlist();
   initFeedback();
+  initHeroToggle();
   initNavScroll();
   initMobileMenu();
   initSmoothScroll();

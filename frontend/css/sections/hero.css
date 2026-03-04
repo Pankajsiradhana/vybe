@@ -19,6 +19,7 @@
     background-size: cover;
     background-position: center top;
     background-repeat: no-repeat;
+    transition: background-image 0.8s ease-in-out;
 }
 
 .hero__bg::after {
@@ -30,6 +31,46 @@
             rgba(237, 232, 224, 0.4) 40%,
             rgba(237, 232, 224, 0.1) 70%,
             transparent 100%);
+}
+
+/* ── Gender Toggle ── */
+.hero__gender-toggle {
+    position: absolute;
+    top: 80px;
+    right: 48px;
+    z-index: 10;
+    display: flex;
+    gap: 8px;
+    padding: 4px;
+    background: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.toggle-btn {
+    padding: 8px 24px;
+    font-family: var(--font-body);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: var(--muted);
+    background: transparent;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.toggle-btn:hover {
+    color: var(--black);
+}
+
+.toggle-btn--active {
+    background: var(--white);
+    color: var(--black);
+    box-shadow: var(--shadow-sm);
 }
 
 /* ── Background Watermark ── */
@@ -79,7 +120,7 @@
 /* ── Floating Text (top-right) ── */
 .hero__floating-text {
     position: absolute;
-    top: 100px;
+    top: 140px;
     right: 48px;
     max-width: 240px;
     z-index: 2;
@@ -210,7 +251,7 @@
     right: 32px;
     color: var(--white);
     font-size: 32px;
-    cursor: none;
+    cursor: pointer;
     z-index: 2001;
 }
 

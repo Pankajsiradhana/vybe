@@ -66,7 +66,7 @@
       <a href="#poll" class="nav__link">EARLY ACCESS</a>
     </div>
 
-    <button class="nav__cta" id="nav-cta">Join Waitlist</button>
+    <button class="nav__cta" id="nav-cta">Comming Soon</button>
 
     <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
       <span></span>
@@ -88,7 +88,7 @@
   <!-- ═══════════════════════════════════════════ -->
   <section class="hero" id="hero">
     <!-- Background Image -->
-    <div class="hero__bg" id="hero-bg" style="background-image: url('assets/images/hero/hero-bg.jpg');"></div>
+    <div class="hero__bg" id="hero-bg" style="background-image: url('assets/images/hero/hero-bg02.png');"></div>
 
     <!-- Background Watermark -->
     <div class="hero__watermark">VYBE</div>
@@ -127,26 +127,16 @@
       PIECE OF CLOTHING IN THE WORLD
     </p>
 
-    <!-- Frosted Glass Letters -->
-    <div class="hero__frosted">VYBE</div>
-
-    <!-- Floating Cards (right side) -->
-    <div class="hero__cards">
-      <div class="hero__card">
-        <div class="hero__card-image"
-          style="background: linear-gradient(135deg, var(--purple-tint), var(--gold-light));"
-          aria-label="AI style preview 1"></div>
-      </div>
-      <div class="hero__card">
-        <div class="hero__card-image"
-          style="background: linear-gradient(135deg, var(--gold-light), var(--purple-tint));"
-          aria-label="AI style preview 2"></div>
-      </div>
-      <div class="hero__card">
-        <div class="hero__card-image" style="background: linear-gradient(135deg, var(--purple-tint), var(--cream));"
-          aria-label="AI style preview 3"></div>
-      </div>
+    <!-- Moving Gender Toggle outside of floating cards which are being removed -->
+    <div class="hero__gender-toggle" id="gender-toggle">
+      <button class="toggle-btn toggle-btn--active" data-gender="female">FEMALE</button>
+      <button class="toggle-btn" data-gender="male">MALE</button>
     </div>
+
+    <!-- Frosted Glass Letters removed per user request -->
+
+    <!-- Floating Cards removed per user request -->
+
 
     <!-- Scroll Indicator -->
     <div class="hero__scroll">
@@ -266,7 +256,7 @@
           <div class="style-card__image-placeholder" style="background: var(--teal);">
             <img src="assets/images/outfits/outfit-04.jpg" alt="Multi-brand fashion try-on" class="style-card__image"
               loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <span style="display:none;" class="style-card__image-placeholder">[ AI IMAGE — outfit-04.jpg ]</span>
+            <span style="display:none;" class="style-card__image-placeholder">[ ANY BRAND PREVIEW ]</span>
           </div>
           <div class="style-card__label">
             <h3>ANY BRAND</h3>
@@ -343,44 +333,21 @@
     </div>
 
     <!-- Polaroid Cards -->
+    <!-- Polaroid Cards: Reduced and Unique -->
     <div class="polaroid-card polaroid-1" data-rotate="-14">
-      <img src="assets/images/outfits/outfit-01.jpg" alt="Fashion outfit style 1" class="polaroid-card__image"
-        loading="lazy" onerror="this.style.background='var(--cream)';">
-    </div>
-    <div class="polaroid-card polaroid-2" data-rotate="8">
-      <img src="assets/images/outfits/outfit-02.jpg" alt="Fashion outfit style 2" class="polaroid-card__image"
-        loading="lazy" onerror="this.style.background='var(--cream)';">
-    </div>
-    <div class="polaroid-card polaroid-3" data-rotate="-5">
-      <img src="assets/images/outfits/outfit-03.jpg" alt="Fashion outfit style 3" class="polaroid-card__image"
-        loading="lazy" onerror="this.style.background='var(--cream)';">
-    </div>
-    <div class="polaroid-card polaroid-4" data-rotate="16">
-      <img src="assets/images/outfits/outfit-04.jpg" alt="Fashion outfit style 4" class="polaroid-card__image"
-        loading="lazy" onerror="this.style.background='var(--cream)';">
-    </div>
-    <div class="polaroid-card polaroid-5" data-rotate="-10">
-      <img src="assets/images/outfits/outfit-05.jpg" alt="Fashion outfit style 5" class="polaroid-card__image"
-        loading="lazy" onerror="this.style.background='var(--cream)';">
-    </div>
-    <div class="polaroid-card polaroid-6" data-rotate="4">
       <img src="assets/images/outfits/outfit-06.jpg" alt="Fashion outfit style 6" class="polaroid-card__image"
         loading="lazy" onerror="this.style.background='var(--cream)';">
     </div>
-    <div class="polaroid-card polaroid-7" data-rotate="-17">
+    <div class="polaroid-card polaroid-2" data-rotate="8">
       <img src="assets/images/outfits/outfit-07.jpg" alt="Fashion outfit style 7" class="polaroid-card__image"
         loading="lazy" onerror="this.style.background='var(--cream)';">
     </div>
-    <div class="polaroid-card polaroid-8" data-rotate="11">
+    <div class="polaroid-card polaroid-3" data-rotate="-5">
       <img src="assets/images/outfits/outfit-08.jpg" alt="Fashion outfit style 8" class="polaroid-card__image"
         loading="lazy" onerror="this.style.background='var(--cream)';">
     </div>
-    <div class="polaroid-card polaroid-9" data-rotate="-7">
+    <div class="polaroid-card polaroid-4" data-rotate="16">
       <img src="assets/images/outfits/outfit-09.jpg" alt="Fashion outfit style 9" class="polaroid-card__image"
-        loading="lazy" onerror="this.style.background='var(--cream)';">
-    </div>
-    <div class="polaroid-card polaroid-10" data-rotate="13">
-      <img src="assets/images/outfits/outfit-10.jpg" alt="Fashion outfit style 10" class="polaroid-card__image"
         loading="lazy" onerror="this.style.background='var(--cream)';">
     </div>
   </section>
@@ -499,24 +466,49 @@
           <span class="badge">AI Styled ✦</span>
         </div>
 
-        <!-- Standard items -->
+        <!-- Standard items: Exactly 10 items to fill the grid perfectly -->
         <div class="wardrobe__item wardrobe__item--standard">
           <img src="assets/images/wardrobe/item-02.jpg" alt="Wardrobe item — casual outfit" class="wardrobe__item-image"
-            loading="lazy" onerror="this.style.background='var(--cream)';">
+            loading="lazy" onerror="this.style.background='var(--accent-4)';">
         </div>
 
         <div class="wardrobe__item wardrobe__item--standard">
-          <img src="assets/images/wardrobe/item-03.jpg" alt="Wardrobe item — evening dress" class="wardrobe__item-image"
-            loading="lazy" onerror="this.style.background='var(--off-white)';">
+          <img src="assets/images/wardrobe/item-03.jpg" alt="Wardrobe item — street style" class="wardrobe__item-image"
+            loading="lazy" onerror="this.style.background='var(--accent-3)';">
         </div>
 
         <div class="wardrobe__item wardrobe__item--standard">
-          <img src="assets/images/wardrobe/item-04.jpg" alt="Wardrobe item — street style" class="wardrobe__item-image"
-            loading="lazy" onerror="this.style.background='var(--cream)';">
+          <img src="assets/images/wardrobe/item-04.jpg" alt="Wardrobe item — leather jacket"
+            class="wardrobe__item-image" loading="lazy" onerror="this.style.background='var(--accent-4)';">
         </div>
 
         <div class="wardrobe__item wardrobe__item--standard">
-          <img src="assets/images/wardrobe/item-05.jpg" alt="Wardrobe item — accessories" class="wardrobe__item-image"
+          <img src="assets/images/wardrobe/item-05.jpg" alt="Wardrobe item — vibrant fashion"
+            class="wardrobe__item-image" loading="lazy" onerror="this.style.background='var(--accent-3)';">
+        </div>
+
+        <div class="wardrobe__item wardrobe__item--standard">
+          <img src="assets/images/wardrobe/item-06.jpg" alt="Wardrobe item — shopping outfit"
+            class="wardrobe__item-image" loading="lazy" onerror="this.style.background='var(--accent-4)';">
+        </div>
+
+        <div class="wardrobe__item wardrobe__item--standard">
+          <img src="assets/images/wardrobe/item-07.jpg" alt="Wardrobe item — classic style" class="wardrobe__item-image"
+            loading="lazy" onerror="this.style.background='var(--accent-3)';">
+        </div>
+
+        <div class="wardrobe__item wardrobe__item--standard">
+          <img src="assets/images/wardrobe/item-08.jpg" alt="Wardrobe item — elegant fit" class="wardrobe__item-image"
+            loading="lazy" onerror="this.style.background='var(--accent-4)';">
+        </div>
+
+        <div class="wardrobe__item wardrobe__item--standard">
+          <img src="assets/images/wardrobe/item-09.png" alt="Wardrobe item — modern look" class="wardrobe__item-image"
+            loading="lazy" onerror="this.style.background='var(--accent-3)';">
+        </div>
+
+        <div class="wardrobe__item wardrobe__item--standard">
+          <img src="assets/images/wardrobe/item-10.png" alt="Wardrobe item — casual denim" class="wardrobe__item-image"
             loading="lazy" onerror="this.style.background='var(--off-white)';">
         </div>
 
@@ -546,14 +538,7 @@
       brand-independent try-on + AI wardrobe in one platform.
     </p>
 
-    <div class="competitor__chips reveal">
-      <span class="competitor__chip">Doji ✗ Fit Prediction</span>
-      <span class="competitor__chip">Zalando ✗ All Brands</span>
-      <span class="competitor__chip">Snapchat ✗ Wardrobe</span>
-      <span class="competitor__chip">Fits App ✗ Avatar</span>
-      <span class="competitor__chip">Glance AI ✗ Try-On</span>
-      <span class="competitor__chip competitor__chip--vybe">VYBE ✓ Everything</span>
-    </div>
+
   </section>
 
   <!-- ═══════════════════════════════════════════ -->
@@ -580,7 +565,7 @@
             <div class="poll-radio">
               <div class="poll-dot"></div>
             </div>
-            <span class="poll-option__label">Yes — take my money now</span>
+            <span class="poll-option__label">Yes — Intersted</span>
             <span class="poll-option__percent">74%</span>
           </div>
           <div class="poll-option" data-value="interesting" data-percent="19">
