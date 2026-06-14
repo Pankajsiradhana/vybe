@@ -1,6 +1,7 @@
 /* ═══════════════════════════════════════════
    VYBE — Shared Components
    Buttons, badges, pills, cards shared styles
+   Editorial Powder Blue Theme
    ═══════════════════════════════════════════ */
 
 /* ── Primary Button ── */
@@ -9,60 +10,63 @@
     align-items: center;
     gap: 8px;
     font-family: var(--font-body);
-    font-size: 10px;
+    font-size: 11px;
     font-weight: 600;
-    letter-spacing: 3px;
+    letter-spacing: 2px;
     text-transform: uppercase;
     padding: 16px 40px;
     border: none;
     border-radius: var(--btn-radius);
-    transition: all 0.3s var(--ease-out);
+    transition: all 0.4s var(--ease-out);
     position: relative;
     overflow: hidden;
     cursor: pointer;
 }
 
 .btn--primary {
-    background: var(--black);
+    background: var(--navy);
     color: var(--white);
 }
 
 .btn--primary:hover {
-    background: var(--purple);
+    background: var(--teal);
     transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
 }
 
 .btn--purple {
-    background: var(--purple);
+    background: var(--navy);
     color: var(--white);
 }
 
 .btn--purple:hover {
-    background: var(--gold);
+    background: var(--teal);
+    box-shadow: var(--shadow-md);
 }
 
 .btn--outline {
     background: transparent;
-    border: 1.5px solid var(--black);
-    color: var(--black);
+    border: 1.5px solid var(--navy);
+    color: var(--navy);
     padding: 14px 28px;
 }
 
 .btn--outline:hover {
-    background: var(--black);
+    background: var(--navy);
     color: var(--white);
+    box-shadow: var(--shadow-sm);
 }
 
 .btn--outline-light {
     background: transparent;
-    border: 1px solid #333;
-    color: #666;
+    border: 1px solid var(--border);
+    color: var(--muted);
     padding: 12px 32px;
 }
 
 .btn--outline-light:hover {
-    border-color: var(--purple);
-    color: var(--white);
+    border-color: var(--teal);
+    color: var(--teal);
 }
 
 /* ── Pill Badge ── */
@@ -78,14 +82,14 @@
 }
 
 .pill--dark {
-    background: rgba(255, 255, 255, 0.1);
-    border: 1px solid rgba(255, 255, 255, 0.2);
-    color: rgba(255, 255, 255, 0.7);
+    background: rgba(26, 43, 76, 0.08);
+    border: 1px solid rgba(26, 43, 76, 0.15);
+    color: var(--navy);
 }
 
 .pill--highlight {
-    background: var(--white);
-    color: var(--purple);
+    background: var(--navy);
+    color: var(--white);
     font-weight: 600;
     padding: 12px 28px;
 }
@@ -103,23 +107,25 @@
     width: 44px;
     height: 44px;
     border-radius: 50%;
-    background: var(--black);
+    background: var(--navy);
     display: flex;
     align-items: center;
     justify-content: center;
     color: var(--white);
     font-size: 14px;
-    transition: background 0.3s ease;
+    transition: all 0.3s ease;
 }
 
 .play-btn:hover .play-btn__circle {
-    background: var(--purple);
+    background: var(--teal);
+    transform: scale(1.05);
 }
 
 .play-btn__text {
     font-family: var(--font-body);
     font-size: 12px;
-    color: var(--black);
+    color: var(--navy);
+    font-weight: 500;
 }
 
 /* ── Badge (AI Styled) ── */
@@ -127,15 +133,15 @@
     position: absolute;
     bottom: 12px;
     right: 12px;
-    background: var(--black);
+    background: var(--navy);
     color: var(--white);
     font-size: 9px;
     letter-spacing: 2px;
     text-transform: uppercase;
     padding: 6px 12px;
-    border-radius: 4px;
+    border-radius: 6px;
     font-family: var(--font-body);
-    font-weight: 500;
+    font-weight: 600;
 }
 
 /* ── Section Header ── */
@@ -146,17 +152,19 @@
 
 .section-header__label {
     font-size: 10px;
-    font-weight: 500;
-    letter-spacing: 4px;
+    font-weight: 600;
+    letter-spacing: 3px;
     text-transform: uppercase;
     margin-bottom: 16px;
+    color: var(--teal);
 }
 
 .section-header__title {
     font-family: var(--font-display);
     font-size: var(--display-md);
-    line-height: 1;
-    letter-spacing: 2px;
+    line-height: 1.05;
+    letter-spacing: 0;
+    color: var(--navy);
 }
 
 .section-header__sub {
@@ -169,7 +177,7 @@
 /* ── Divider ── */
 .divider {
     height: 1px;
-    background: #222;
+    background: var(--border);
     margin: 56px 0;
 }
 
@@ -179,7 +187,7 @@
     height: 40px;
     min-width: 40px;
     border-radius: 10px;
-    background: linear-gradient(135deg, var(--purple), var(--gold));
+    background: linear-gradient(135deg, var(--navy), var(--teal));
     display: flex;
     align-items: center;
     justify-content: center;
@@ -190,9 +198,10 @@
 .confirm-msg {
     display: none;
     font-size: 12px;
-    color: #555;
+    color: var(--teal);
     margin-top: 12px;
     font-family: var(--font-body);
+    font-weight: 500;
 }
 
 .confirm-msg.show {

@@ -13,6 +13,7 @@ import { initPoll } from './interactions/poll.js';
 import { initWaitlist } from './interactions/waitlist.js';
 import { initFeedback } from './interactions/feedback.js';
 import { initHeroToggle } from './sections/hero-toggle.js';
+import { initTryOn } from './interactions/tryon.js';
 
 /**
  * Initialize all VYBE modules when the DOM is fully loaded.
@@ -29,6 +30,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initWaitlist();
   initFeedback();
   initHeroToggle();
+  initTryOn();
   initNavScroll();
   initMobileMenu();
   initSmoothScroll();

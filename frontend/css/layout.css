@@ -1,6 +1,7 @@
 /* ═══════════════════════════════════════════
    VYBE — Layout Utilities
    Grid, flex, spacing, and layout helpers
+   Editorial Powder Blue Theme
    ═══════════════════════════════════════════ */
 
 /* ── Section Base ── */
@@ -12,11 +13,11 @@
 
 .section--dark {
     background: var(--dark);
-    color: var(--white);
+    color: var(--navy);
 }
 
 .section--black {
-    background: var(--black);
+    background: var(--navy);
     color: var(--white);
 }
 
@@ -26,6 +27,11 @@
 
 .section--white {
     background: var(--white);
+}
+
+.section--powder {
+    background: var(--powder-blue);
+    color: var(--navy);
 }
 
 /* ── Container ── */

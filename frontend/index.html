@@ -48,6 +48,7 @@
   <link rel="stylesheet" href="css/sections/poll.css">
   <link rel="stylesheet" href="css/sections/footer.css">
   <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/sections/tryon.css">
 
 </head>
 
@@ -66,7 +67,7 @@
       <a href="#poll" class="nav__link">EARLY ACCESS</a>
     </div>
 
-    <button class="nav__cta" id="nav-cta">Comming Soon</button>
+    <button class="nav__cta tryon-trigger" id="nav-cta">Try AI Beta</button>
 
     <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
       <span></span>
@@ -212,7 +213,7 @@
         <!-- Card 1 -->
         <div class="style-card style-card--1">
           <div class="style-card__image-placeholder" style="background: var(--orange);">
-            <img src="assets/images/outfits/outfit-01.jpg" alt="Streetwear virtual try-on style"
+            <img src="assets/images/outfits/outfit-01.png" alt="Streetwear virtual try-on style"
               class="style-card__image" loading="lazy"
               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
             <span style="display:none;" class="style-card__image-placeholder">[ AI IMAGE — outfit-01.jpg ]</span>
@@ -226,7 +227,7 @@
         <!-- Card 2 -->
         <div class="style-card style-card--2">
           <div class="style-card__image-placeholder" style="background: var(--blue-card);">
-            <img src="assets/images/outfits/outfit-02.jpg" alt="AI wardrobe style preview" class="style-card__image"
+            <img src="assets/images/outfits/outfit-02.png" alt="AI wardrobe style preview" class="style-card__image"
               loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
             <span style="display:none;" class="style-card__image-placeholder">[ AI IMAGE — outfit-02.jpg ]</span>
           </div>
@@ -240,7 +241,7 @@
         <div class="style-card style-card--3">
           <span class="style-cards__sticker style-cards__sticker--star style-cards__sticker--star-top">✦</span>
           <div class="style-card__image-placeholder" style="background: var(--purple);">
-            <img src="assets/images/outfits/outfit-03.jpg" alt="Fit intelligence style analysis"
+            <img src="assets/images/outfits/outfit-03.png" alt="Fit intelligence style analysis"
               class="style-card__image" loading="lazy"
               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
             <span style="display:none;" class="style-card__image-placeholder">[ AI IMAGE — outfit-03.jpg ]</span>
@@ -254,7 +255,7 @@
         <!-- Card 4 -->
         <div class="style-card style-card--4">
           <div class="style-card__image-placeholder" style="background: var(--teal);">
-            <img src="assets/images/outfits/outfit-04.jpg" alt="Multi-brand fashion try-on" class="style-card__image"
+            <img src="assets/images/outfits/outfit-04.png" alt="Multi-brand fashion try-on" class="style-card__image"
               loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
             <span style="display:none;" class="style-card__image-placeholder">[ ANY BRAND PREVIEW ]</span>
           </div>
@@ -267,7 +268,7 @@
         <!-- Card 5 -->
         <div class="style-card style-card--5">
           <div class="style-card__image-placeholder" style="background: var(--pink);">
-            <img src="assets/images/outfits/outfit-05.jpg" alt="Digital wardrobe collection" class="style-card__image"
+            <img src="assets/images/outfits/outfit-05.png" alt="Digital wardrobe collection" class="style-card__image"
               loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
             <span style="display:none;" class="style-card__image-placeholder">[ AI IMAGE — outfit-05.jpg ]</span>
           </div>
@@ -308,7 +309,7 @@
 
       <!-- CTA -->
       <div class="style-cards__cta reveal">
-        <button class="btn btn--outline">EXPLORE MORE COLLECTION →</button>
+        <button class="btn btn--outline tryon-trigger">EXPLORE MORE COLLECTION →</button>
       </div>
     </div>
   </section>
@@ -328,7 +329,7 @@
         Shop with complete confidence for the first time.
       </p>
       <div class="polaroids__cta reveal">
-        <button class="btn btn--primary">Try It First →</button>
+        <button class="btn btn--primary tryon-trigger">Try It First →</button>
       </div>
     </div>
 
@@ -460,7 +461,7 @@
       <div class="wardrobe__visual reveal">
         <!-- Featured item -->
         <div class="wardrobe__item wardrobe__item--featured">
-          <img src="assets/images/wardrobe/item-01.jpg" alt="Featured wardrobe item — AI styled jacket"
+          <img src="assets/images/wardrobe/item-01.png" alt="Featured wardrobe item — AI styled jacket"
             class="wardrobe__item-image" loading="lazy"
             onerror="this.style.background='linear-gradient(135deg, var(--purple-tint), var(--gold-light))';">
           <span class="badge">AI Styled ✦</span>
@@ -468,37 +469,37 @@
 
         <!-- Standard items: Exactly 10 items to fill the grid perfectly -->
         <div class="wardrobe__item wardrobe__item--standard">
-          <img src="assets/images/wardrobe/item-02.jpg" alt="Wardrobe item — casual outfit" class="wardrobe__item-image"
+          <img src="assets/images/wardrobe/item-02.png" alt="Wardrobe item — casual outfit" class="wardrobe__item-image"
             loading="lazy" onerror="this.style.background='var(--accent-4)';">
         </div>
 
         <div class="wardrobe__item wardrobe__item--standard">
-          <img src="assets/images/wardrobe/item-03.jpg" alt="Wardrobe item — street style" class="wardrobe__item-image"
+          <img src="assets/images/wardrobe/item-03.png" alt="Wardrobe item — street style" class="wardrobe__item-image"
             loading="lazy" onerror="this.style.background='var(--accent-3)';">
         </div>
 
         <div class="wardrobe__item wardrobe__item--standard">
-          <img src="assets/images/wardrobe/item-04.jpg" alt="Wardrobe item — leather jacket"
+          <img src="assets/images/wardrobe/item-04.png" alt="Wardrobe item — leather jacket"
             class="wardrobe__item-image" loading="lazy" onerror="this.style.background='var(--accent-4)';">
         </div>
 
         <div class="wardrobe__item wardrobe__item--standard">
-          <img src="assets/images/wardrobe/item-05.jpg" alt="Wardrobe item — vibrant fashion"
+          <img src="assets/images/wardrobe/item-05.png" alt="Wardrobe item — vibrant fashion"
             class="wardrobe__item-image" loading="lazy" onerror="this.style.background='var(--accent-3)';">
         </div>
 
         <div class="wardrobe__item wardrobe__item--standard">
-          <img src="assets/images/wardrobe/item-06.jpg" alt="Wardrobe item — shopping outfit"
+          <img src="assets/images/wardrobe/item-06.png" alt="Wardrobe item — shopping outfit"
             class="wardrobe__item-image" loading="lazy" onerror="this.style.background='var(--accent-4)';">
         </div>
 
         <div class="wardrobe__item wardrobe__item--standard">
-          <img src="assets/images/wardrobe/item-07.jpg" alt="Wardrobe item — classic style" class="wardrobe__item-image"
+          <img src="assets/images/wardrobe/item-07.png" alt="Wardrobe item — classic style" class="wardrobe__item-image"
             loading="lazy" onerror="this.style.background='var(--accent-3)';">
         </div>
 
         <div class="wardrobe__item wardrobe__item--standard">
-          <img src="assets/images/wardrobe/item-08.jpg" alt="Wardrobe item — elegant fit" class="wardrobe__item-image"
+          <img src="assets/images/wardrobe/item-08.png" alt="Wardrobe item — elegant fit" class="wardrobe__item-image"
             loading="lazy" onerror="this.style.background='var(--accent-4)';">
         </div>
 
@@ -718,6 +719,165 @@
     <span class="footer__tagline">Dress Your Reality · Coming 2025</span>
     <span class="footer__copy">© 2025 VYBE · Pre-Launch</span>
   </footer>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- VIRTUAL TRY-ON MODAL                        -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div class="tryon-modal" id="tryon-modal">
+    <div class="tryon__container">
+      
+      <!-- Avatar Canvas (Left/Background) -->
+      <div class="tryon__avatar-canvas">
+        <img id="tryon-model-img" class="tryon__avatar-image" src="assets/images/hero/hero-bg03.png" alt="VYBE AI Avatar Model">
+        <div class="tryon__scanner-line" id="tryon-scanner"></div>
+        <div class="tryon__canvas-overlay"></div>
+      </div>
+
+      <!-- Control Panel (Right) -->
+      <div class="tryon__panel">
+        <button class="tryon__close" id="tryon-close" aria-label="Close try-on modal">✕</button>
+        
+        <div class="tryon__header">
+          <h2 class="tryon__title">VYBE <span class="accent">STUDIO</span></h2>
+          <p class="tryon__subtitle">Virtual try-on & size intelligence</p>
+        </div>
+
+        <div class="tryon__categories">
+          <div class="tryon__categories-inner">
+            <button class="tryon__category-btn active" data-category="all">All</button>
+            <button class="tryon__category-btn" data-category="tops">Tops</button>
+            <button class="tryon__category-btn" data-category="bottoms">Bottoms</button>
+            <button class="tryon__category-btn" data-category="outerwear">Outerwear</button>
+            <button class="tryon__category-btn" data-category="shoes">Shoes</button>
+          </div>
+        </div>
+
+        <div class="tryon__grid-container">
+          <div class="tryon__grid">
+            
+            <!-- Item 1: Blouse -->
+            <div class="tryon-card selected" data-category="tops" data-brand="Celine" data-name="Draped Silk Blouse" data-price="$890" data-shop-url="https://www.celine.com" data-tryon-img="https://lh3.googleusercontent.com/aida-public/AB6AXuC1Jw7nkjEYmElyHMHdlACdNMocYV-zMbxs4qsUkjcuhZAjovvfOFEpwMpAjPvWxCOCZ_CwBQn3isJ1liPhJW3vcfeJmrPEW4KqtMNY3Fwyh0y7A0qAOn--jV2dtDsOMurL_Yg-ovDF9d7dmmChRnudOPfL5CcjMAQqhkIX33HwX5v4oKr3fJ6f6H0lTPK7OX5mLXKGy_8z3FtlTbydtjTn8Z4z-VTOMqSgJjTwdkzvXJJRYCzly--niYR1zSZmRt1VTz2B3vznqPA">
+              <div class="tryon-card__badge"><span class="tryon-card__badge-icon">✦</span> 98% Match</div>
+              <div class="tryon-card__img-box">
+                <img class="tryon-card__image" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbtCzOL6zvuL3Mwl2H_Dzyf1czy-sM6XTC2ePbhdDwEDHncHARdOPb8bqnpZphSaXUGY0CFXspVZ_aaLNHtoHEblelik_PVES_rsS2ETtdhto-cf0ZHtYKJrOUlyJVpkvPC-7-mZya4em2f1B2AJOiM5KAOp7mw--b31MOdNjUQYTd-Cpjjx7pgprAlwDpEvXabphG4ZatELbHu05BFZHB9yYQrD5euzQdyk8Qkhs1KC15pq4Rv5UEfROp_1LJU_yDpbnoSFwR0H8" alt="Silk Blouse">
+              </div>
+              <div class="tryon-card__info">
+                <p class="tryon-card__brand">Celine</p>
+                <p class="tryon-card__name">Draped Silk Blouse</p>
+                <p class="tryon-card__price">$890</p>
+              </div>
+            </div>
+
+            <!-- Item 2: Trousers -->
+            <div class="tryon-card" data-category="bottoms" data-brand="The Row" data-name="Wool Trousers" data-price="$1,250" data-shop-url="https://www.therow.com" data-tryon-img="https://lh3.googleusercontent.com/aida-public/AB6AXuC1Jw7nkjEYmElyHMHdlACdNMocYV-zMbxs4qsUkjcuhZAjovvfOFEpwMpAjPvWxCOCZ_CwBQn3isJ1liPhJW3vcfeJmrPEW4KqtMNY3Fwyh0y7A0qAOn--jV2dtDsOMurL_Yg-ovDF9d7dmmChRnudOPfL5CcjMAQqhkIX33HwX5v4oKr3fJ6f6H0lTPK7OX5mLXKGy_8z3FtlTbydtjTn8Z4z-VTOMqSgJjTwdkzvXJJRYCzly--niYR1zSZmRt1VTz2B3vznqPA">
+              <div class="tryon-card__badge"><span class="tryon-card__badge-icon">✦</span> 95% Match</div>
+              <div class="tryon-card__img-box">
+                <img class="tryon-card__image" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAF4xBKugFkIEydMU5fvDmieUL_dQEoiyoA2RrMQK8qNgJqcFgi68IxqEfy0OByvAla0-_M8VRxt5-sE6TFE7kldo5kusrBRM9jR9CRBCZ0WfnBNnDdmEijr8-fFLvv6S6DkbrU6IthLjDobI_2RRqELDuvQEqb-SbPc651SWKAhKNERVnUs9ZyMyMUtqW-u32Wds1SsW3DAmM9O9V5LV-G8ly-pkFeePg7GkAQE-2-KD-b8GVm5N5NniGwpphw9jBHz2VvWOC4Ypg" alt="Wool Trousers">
+              </div>
+              <div class="tryon-card__info">
+                <p class="tryon-card__brand">The Row</p>
+                <p class="tryon-card__name">Wool Trousers</p>
+                <p class="tryon-card__price">$1,250</p>
+              </div>
+            </div>
+
+            <!-- Item 3: Mules -->
+            <div class="tryon-card" data-category="shoes" data-brand="Bottega Veneta" data-name="Leather Mules" data-price="$720" data-shop-url="https://www.bottegaveneta.com" data-tryon-img="https://lh3.googleusercontent.com/aida-public/AB6AXuC1Jw7nkjEYmElyHMHdlACdNMocYV-zMbxs4qsUkjcuhZAjovvfOFEpwMpAjPvWxCOCZ_CwBQn3isJ1liPhJW3vcfeJmrPEW4KqtMNY3Fwyh0y7A0qAOn--jV2dtDsOMurL_Yg-ovDF9d7dmmChRnudOPfL5CcjMAQqhkIX33HwX5v4oKr3fJ6f6H0lTPK7OX5mLXKGy_8z3FtlTbydtjTn8Z4z-VTOMqSgJjTwdkzvXJJRYCzly--niYR1zSZmRt1VTz2B3vznqPA">
+              <div class="tryon-card__badge"><span class="tryon-card__badge-icon">✦</span> 92% Match</div>
+              <div class="tryon-card__img-box">
+                <img class="tryon-card__image" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmTceKnk-inAhp7WK5wiMHP47aT0Fv4pnZvUbSKVUYuqmozfFS3mf1VQFfwTt89_GCEYOp1KXTlNzHPM9mzYOLTFt3rz7olKz9xEr62zPatl9VEAvDAbu1qJDtk88u-4MYOgZc4p87VzPJbxgtOItkrmZY1ilpnRkwM1R4c5LfmAUdU-Lk_nFIeAyvjyLbXFqcr8NyS1ExvU_RVRFdxf2Um9AN4TP0e5HHyhpzd4Y0lVepRSMqUuUSIp3Bcomq3yq7vWZb8mkfLzo" alt="Leather Mules">
+              </div>
+              <div class="tryon-card__info">
+                <p class="tryon-card__brand">Bottega Veneta</p>
+                <p class="tryon-card__name">Leather Mules</p>
+                <p class="tryon-card__price">$720</p>
+              </div>
+            </div>
+
+            <!-- Item 4: Gold Chain -->
+            <div class="tryon-card" data-category="outerwear" data-brand="Mejuri" data-name="Gold Chain" data-price="$150" data-shop-url="https://mejuri.com" data-tryon-img="https://lh3.googleusercontent.com/aida-public/AB6AXuC1Jw7nkjEYmElyHMHdlACdNMocYV-zMbxs4qsUkjcuhZAjovvfOFEpwMpAjPvWxCOCZ_CwBQn3isJ1liPhJW3vcfeJmrPEW4KqtMNY3Fwyh0y7A0qAOn--jV2dtDsOMurL_Yg-ovDF9d7dmmChRnudOPfL5CcjMAQqhkIX33HwX5v4oKr3fJ6f6H0lTPK7OX5mLXKGy_8z3FtlTbydtjTn8Z4z-VTOMqSgJjTwdkzvXJJRYCzly--niYR1zSZmRt1VTz2B3vznqPA">
+              <div class="tryon-card__badge"><span class="tryon-card__badge-icon">✦</span> 90% Match</div>
+              <div class="tryon-card__img-box">
+                <img class="tryon-card__image" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHqQPDBCzsKnzp56NJp6PaetPHG1TTyMAQwaTq1LNsVunfJswROxZkDjQ02afZ1VCb1OM7XJDgU8CgDjGZ7eGorDgO19CsWTG3lgmvc9pZONVqw8LBTT2o3HcyYfQO0qbSOJwOjEUP9ZZWoPdkwe1P86Hc8eWkXmUdpqlVWXS7kZ5YZsQqWLZKiuxH85OWdsvzrfqAsDD1dzmcQK_Hes93DoXra43aJY-XBYxrBxk265ByOWWAlumE0RZlK-0B23-n5hqJSRm2suA" alt="Gold Chain">
+              </div>
+              <div class="tryon-card__info">
+                <p class="tryon-card__brand">Mejuri</p>
+                <p class="tryon-card__name">Gold Chain</p>
+                <p class="tryon-card__price">$150</p>
+              </div>
+            </div>
+
+            <!-- Item 5: Trench Coat -->
+            <div class="tryon-card" data-category="outerwear" data-brand="Saint Laurent" data-name="Trench Coat" data-price="$2,900" data-shop-url="https://www.ysl.com" data-tryon-img="https://lh3.googleusercontent.com/aida-public/AB6AXuC1Jw7nkjEYmElyHMHdlACdNMocYV-zMbxs4qsUkjcuhZAjovvfOFEpwMpAjPvWxCOCZ_CwBQn3isJ1liPhJW3vcfeJmrPEW4KqtMNY3Fwyh0y7A0qAOn--jV2dtDsOMurL_Yg-ovDF9d7dmmChRnudOPfL5CcjMAQqhkIX33HwX5v4oKr3fJ6f6H0lTPK7OX5mLXKGy_8z3FtlTbydtjTn8Z4z-VTOMqSgJjTwdkzvXJJRYCzly--niYR1zSZmRt1VTz2B3vznqPA">
+              <div class="tryon-card__badge"><span class="tryon-card__badge-icon">✦</span> 97% Match</div>
+              <div class="tryon-card__img-box">
+                <img class="tryon-card__image" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbtCzOL6zvuL3Mwl2H_Dzyf1czy-sM6XTC2ePbhdDwEDHncHARdOPb8bqnpZphSaXUGY0CFXspVZ_aaLNHtoHEblelik_PVES_rsS2ETtdhto-cf0ZHtYKJrOUlyJVpkvPC-7-mZya4em2f1B2AJOiM5KAOp7mw--b31MOdNjUQYTd-Cpjjx7pgprAlwDpEvXabphG4ZatELbHu05BFZHB9yYQrD5euzQdyk8Qkhs1KC15pq4Rv5UEfROp_1LJU_yDpbnoSFwR0H8" alt="Trench Coat">
+              </div>
+              <div class="tryon-card__info">
+                <p class="tryon-card__brand">Saint Laurent</p>
+                <p class="tryon-card__name">Double-Breasted Trench</p>
+                <p class="tryon-card__price">$2,900</p>
+              </div>
+            </div>
+
+            <!-- Item 6: Knit Sweater -->
+            <div class="tryon-card" data-category="tops" data-brand="Prada" data-name="Ribbed Knit Sweater" data-price="$1,100" data-shop-url="https://www.prada.com" data-tryon-img="https://lh3.googleusercontent.com/aida-public/AB6AXuC1Jw7nkjEYmElyHMHdlACdNMocYV-zMbxs4qsUkjcuhZAjovvfOFEpwMpAjPvWxCOCZ_CwBQn3isJ1liPhJW3vcfeJmrPEW4KqtMNY3Fwyh0y7A0qAOn--jV2dtDsOMurL_Yg-ovDF9d7dmmChRnudOPfL5CcjMAQqhkIX33HwX5v4oKr3fJ6f6H0lTPK7OX5mLXKGy_8z3FtlTbydtjTn8Z4z-VTOMqSgJjTwdkzvXJJRYCzly--niYR1zSZmRt1VTz2B3vznqPA">
+              <div class="tryon-card__badge"><span class="tryon-card__badge-icon">✦</span> 94% Match</div>
+              <div class="tryon-card__img-box">
+                <img class="tryon-card__image" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbtCzOL6zvuL3Mwl2H_Dzyf1czy-sM6XTC2ePbhdDwEDHncHARdOPb8bqnpZphSaXUGY0CFXspVZ_aaLNHtoHEblelik_PVES_rsS2ETtdhto-cf0ZHtYKJrOUlyJVpkvPC-7-mZya4em2f1B2AJOiM5KAOp7mw--b31MOdNjUQYTd-Cpjjx7pgprAlwDpEvXabphG4ZatELbHu05BFZHB9yYQrD5euzQdyk8Qkhs1KC15pq4Rv5UEfROp_1LJU_yDpbnoSFwR0H8" alt="Knit Sweater">
+              </div>
+              <div class="tryon-card__info">
+                <p class="tryon-card__brand">Prada</p>
+                <p class="tryon-card__name">Oversized Ribbed Knit</p>
+                <p class="tryon-card__price">$1,100</p>
+              </div>
+            </div>
+
+            <!-- Item 7: Denim Jeans -->
+            <div class="tryon-card" data-category="bottoms" data-brand="Acne Studios" data-name="1996 Denim" data-price="$360" data-shop-url="https://www.acnestudios.com" data-tryon-img="https://lh3.googleusercontent.com/aida-public/AB6AXuC1Jw7nkjEYmElyHMHdlACdNMocYV-zMbxs4qsUkjcuhZAjovvfOFEpwMpAjPvWxCOCZ_CwBQn3isJ1liPhJW3vcfeJmrPEW4KqtMNY3Fwyh0y7A0qAOn--jV2dtDsOMurL_Yg-ovDF9d7dmmChRnudOPfL5CcjMAQqhkIX33HwX5v4oKr3fJ6f6H0lTPK7OX5mLXKGy_8z3FtlTbydtjTn8Z4z-VTOMqSgJjTwdkzvXJJRYCzly--niYR1zSZmRt1VTz2B3vznqPA">
+              <div class="tryon-card__badge"><span class="tryon-card__badge-icon">✦</span> 89% Match</div>
+              <div class="tryon-card__img-box">
+                <img class="tryon-card__image" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAF4xBKugFkIEydMU5fvDmieUL_dQEoiyoA2RrMQK8qNgJqcFgi68IxqEfy0OByvAla0-_M8VRxt5-sE6TFE7kldo5kusrBRM9jR9CRBCZ0WfnBNnDdmEijr8-fFLvv6S6DkbrU6IthLjDobI_2RRqELDuvQEqb-SbPc651SWKAhKNERVnUs9ZyMyMUtqW-u32Wds1SsW3DAmM9O9V5LV-G8ly-pkFeePg7GkAQE-2-KD-b8GVm5N5NniGwpphw9jBHz2VvWOC4Ypg" alt="Denim Jeans">
+              </div>
+              <div class="tryon-card__info">
+                <p class="tryon-card__brand">Acne Studios</p>
+                <p class="tryon-card__name">1996 Classic Denim</p>
+                <p class="tryon-card__price">$360</p>
+              </div>
+            </div>
+
+            <!-- Item 8: Loafers -->
+            <div class="tryon-card" data-category="shoes" data-brand="Gucci" data-name="Horsebit Loafers" data-price="$950" data-shop-url="https://www.gucci.com" data-tryon-img="https://lh3.googleusercontent.com/aida-public/AB6AXuC1Jw7nkjEYmElyHMHdlACdNMocYV-zMbxs4qsUkjcuhZAjovvfOFEpwMpAjPvWxCOCZ_CwBQn3isJ1liPhJW3vcfeJmrPEW4KqtMNY3Fwyh0y7A0qAOn--jV2dtDsOMurL_Yg-ovDF9d7dmmChRnudOPfL5CcjMAQqhkIX33HwX5v4oKr3fJ6f6H0lTPK7OX5mLXKGy_8z3FtlTbydtjTn8Z4z-VTOMqSgJjTwdkzvXJJRYCzly--niYR1zSZmRt1VTz2B3vznqPA">
+              <div class="tryon-card__badge"><span class="tryon-card__badge-icon">✦</span> 91% Match</div>
+              <div class="tryon-card__img-box">
+                <img class="tryon-card__image" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmTceKnk-inAhp7WK5wiMHP47aT0Fv4pnZvUbSKVUYuqmozfFS3mf1VQFfwTt89_GCEYOp1KXTlNzHPM9mzYOLTFt3rz7olKz9xEr62zPatl9VEAvDAbu1qJDtk88u-4MYOgZc4p87VzPJbxgtOItkrmZY1ilpnRkwM1R4c5LfmAUdU-Lk_nFIeAyvjyLbXFqcr8NyS1ExvU_RVRFdxf2Um9AN4TP0e5HHyhpzd4Y0lVepRSMqUuUSIp3Bcomq3yq7vWZb8mkfLzo" alt="Horsebit Loafers">
+              </div>
+              <div class="tryon-card__info">
+                <p class="tryon-card__brand">Gucci</p>
+                <p class="tryon-card__name">Classic Horsebit Loafers</p>
+                <p class="tryon-card__price">$950</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="tryon__actions">
+          <div class="tryon-action-card">
+            <div>
+              <p class="tryon-action-card__label">Selected Piece</p>
+              <p class="tryon-action-card__name" id="tryon-action-name">Draped Silk Blouse</p>
+              <p class="tryon-action-card__brand" id="tryon-action-brand">Celine · $890</p>
+              <a class="tryon-action-card__link" id="tryon-action-link" href="https://www.celine.com" target="_blank">Shop Item ↗</a>
+            </div>
+            <button class="tryon-action-card__btn" id="tryon-action-btn">Try On</button>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
 
   <!-- GSAP (loaded before module script to guarantee availability) -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>

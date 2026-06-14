@@ -1,6 +1,6 @@
 /* ═══════════════════════════════════════════
-   VYBE — Hero Section (WISE Brand Style)
-   Full-bleed editorial with massive typography
+   VYBE — Hero Section (Editorial Powder Blue)
+   Full-bleed editorial with elegant serif typography
    ═══════════════════════════════════════════ */
 
 .hero {
@@ -8,7 +8,7 @@
     overflow: hidden;
     position: relative;
     padding-top: var(--nav-height);
-    background: linear-gradient(160deg, #EDE8E0 0%, #F0ECE4 40%, #E8F0F8 100%);
+    background: linear-gradient(160deg, #D4EAF2 0%, #C5DFE9 30%, #E8F0F5 70%, #F9F8F6 100%);
 }
 
 /* ── Background Image ── */
@@ -27,9 +27,9 @@
     position: absolute;
     inset: 0;
     background: linear-gradient(to right,
-            rgba(237, 232, 224, 0.85) 0%,
-            rgba(237, 232, 224, 0.4) 40%,
-            rgba(237, 232, 224, 0.1) 70%,
+            rgba(176, 212, 227, 0.85) 0%,
+            rgba(197, 223, 233, 0.5) 35%,
+            rgba(212, 232, 239, 0.15) 65%,
             transparent 100%);
 }
 
@@ -42,11 +42,11 @@
     display: flex;
     gap: 8px;
     padding: 4px;
-    background: rgba(255, 255, 255, 0.3);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
     border-radius: 30px;
-    border: 1px solid rgba(255, 255, 255, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.6);
 }
 
 .toggle-btn {
@@ -64,12 +64,12 @@
 }
 
 .toggle-btn:hover {
-    color: var(--black);
+    color: var(--navy);
 }
 
 .toggle-btn--active {
     background: var(--white);
-    color: var(--black);
+    color: var(--navy);
     box-shadow: var(--shadow-sm);
 }
 
@@ -79,14 +79,15 @@
     z-index: 1;
     font-family: var(--font-display);
     font-size: clamp(200px, 25vw, 380px);
-    color: rgba(13, 13, 13, 0.04);
+    color: rgba(26, 43, 76, 0.04);
     bottom: -40px;
     left: 0;
     right: 0;
     text-align: center;
-    letter-spacing: 20px;
+    letter-spacing: 12px;
     pointer-events: none;
     line-height: 1;
+    font-weight: 800;
 }
 
 /* ── Main Headline (top-left) ── */
@@ -101,9 +102,10 @@
     display: block;
     font-family: var(--font-display);
     font-size: var(--display-xl);
-    line-height: 0.88;
-    color: var(--black);
+    line-height: 0.92;
+    color: var(--navy);
     overflow: hidden;
+    font-weight: 700;
 }
 
 .hero__headline-word span {
@@ -111,7 +113,7 @@
 }
 
 .hero__headline-word--gradient span {
-    background: linear-gradient(135deg, var(--purple), var(--gold));
+    background: linear-gradient(135deg, var(--navy), var(--teal));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -129,7 +131,7 @@
 .hero__caption {
     font-family: var(--font-body);
     font-size: 11px;
-    color: #666;
+    color: var(--muted);
     line-height: 1.8;
     letter-spacing: 1px;
     text-transform: uppercase;
@@ -147,7 +149,7 @@
     z-index: 2;
     font-family: var(--font-body);
     font-size: 11px;
-    color: rgba(13, 13, 13, 0.5);
+    color: rgba(26, 43, 76, 0.45);
     line-height: 1.9;
     letter-spacing: 1px;
     text-transform: uppercase;
@@ -163,10 +165,10 @@
     z-index: 3;
     font-family: var(--font-display);
     font-size: clamp(80px, 12vw, 160px);
-    letter-spacing: 8px;
+    letter-spacing: 4px;
     color: transparent;
-    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.4);
-    background: rgba(255, 255, 255, 0.08);
+    -webkit-text-stroke: 1px rgba(26, 43, 76, 0.15);
+    background: rgba(255, 255, 255, 0.12);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     padding: 12px 48px;
@@ -187,13 +189,14 @@
 
 .hero__card {
     width: 120px;
-    background: rgba(255, 255, 255, 0.6);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
     border-radius: 12px;
     padding: 12px;
     border: 1px solid rgba(255, 255, 255, 0.8);
     overflow: hidden;
+    box-shadow: var(--shadow-sm);
 }
 
 .hero__card-image {
@@ -214,7 +217,7 @@
     font-size: 10px;
     letter-spacing: 3px;
     text-transform: uppercase;
-    color: rgba(13, 13, 13, 0.4);
+    color: rgba(26, 43, 76, 0.35);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -231,7 +234,7 @@
     position: fixed;
     inset: 0;
     z-index: 2000;
-    background: rgba(0, 0, 0, 0.9);
+    background: rgba(26, 43, 76, 0.92);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -259,12 +262,13 @@
     width: 80%;
     max-width: 800px;
     aspect-ratio: 16/9;
-    background: var(--dark);
-    border-radius: 12px;
+    background: var(--off-white);
+    border-radius: 16px;
     display: flex;
     align-items: center;
     justify-content: center;
     color: var(--muted);
     font-size: 14px;
     font-family: var(--font-body);
+    box-shadow: var(--shadow-xl);
 }

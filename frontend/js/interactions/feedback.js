@@ -29,9 +29,9 @@ export function initFeedback() {
         if (len > 900) {
             counter.style.color = '#C9184A';
         } else if (len > 700) {
-            counter.style.color = 'var(--gold)';
+            counter.style.color = 'var(--teal)';
         } else {
-            counter.style.color = '#444';
+            counter.style.color = '';
         }
     });
 
@@ -46,7 +46,7 @@ export function initFeedback() {
         if (!validateFeedback(message)) {
             textarea.style.borderColor = '#C9184A';
             setTimeout(() => {
-                textarea.style.borderColor = '#333';
+                textarea.style.borderColor = '';
             }, 1500);
             return;
         }

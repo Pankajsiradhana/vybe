@@ -1,44 +1,58 @@
 /* ═══════════════════════════════════════════
    VYBE — CSS Custom Properties (Design Tokens)
-   All design variables centralized here
+   Editorial Powder Blue Theme
    ═══════════════════════════════════════════ */
 
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@1,300;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@1,300;1,400&display=swap');
 
 :root {
     /* ── Core Colors ── */
-    --black: #0D0D0D;
-    --dark: #141414;
-    --dark-card: #1A1A1A;
+    --black: #1A2B4C;
+    --dark: #B0D4E3;
+    --dark-card: #C5DFE9;
     --white: #FFFFFF;
-    --off-white: #F4F2EE;
-    --cream: #EDE8E0;
+    --off-white: #F9F8F6;
+    --cream: #EFF1ED;
 
     /* ── Brand Colors ── */
-    --purple: #9B6FA8;
-    --purple-light: #C9A8D8;
-    --purple-tint: rgba(155, 111, 168, 0.1);
-    --gold: #C8A97E;
-    --gold-light: #F0E6D0;
+    --purple: #1A2B4C;
+    --purple-light: #6B8FAD;
+    --purple-tint: rgba(26, 43, 76, 0.08);
+    --gold: #4A7C90;
+    --gold-light: #D4E8EF;
 
     /* ── Neutral ── */
-    --muted: #888888;
-    --border: #E2DDD8;
+    --muted: #6B7B8D;
+    --border: #D0DDE4;
 
     /* ── Accent Colors (Unified Palette) ── */
     --accent-1: var(--purple-light);
     --accent-2: var(--gold-light);
-    --accent-3: #F4F2EE;
+    --accent-3: #F9F8F6;
     /* Off-white */
-    --accent-4: #EDE8E0;
+    --accent-4: #EFF1ED;
     /* Cream */
+
+    /* ── Additional Theme Colors ── */
+    --powder-blue: #B0D4E3;
+    --powder-blue-light: #D4EAF2;
+    --navy: #1A2B4C;
+    --navy-light: #2D4A6B;
+    --teal: #4A7C90;
+    --teal-light: #6B9DAD;
+    --charcoal: #2C3E50;
+
+    /* ── Card Colors (for style cards fallbacks) ── */
+    --orange: #B0D4E3;
+    --blue-card: #C5DFE9;
+    --pink: #D4E8EF;
 
     /* ── Spacing ── */
     --section-padding: 120px 48px;
     --nav-height: 65px;
-    --card-radius: 24px;
+    --card-radius: 16px;
     --item-radius: 12px;
-    --btn-radius: 0px;
+    --btn-radius: 8px;
 
     /* ── Typography Scale ── */
     --display-xl: clamp(56px, 10vw, 140px);
@@ -52,17 +66,17 @@
     --micro: 10px;
 
     /* ── Font Families ── */
-    --font-display: 'Bebas Neue', Impact, sans-serif;
-    --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     --font-accent: 'Cormorant Garamond', Georgia, serif;
 
     /* ── Transitions ── */
     --ease-out: cubic-bezier(0.25, 0.46, 0.45, 0.94);
     --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
 
-    /* ── Shadows ── */
-    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
-    --shadow-md: 0 8px 32px rgba(0, 0, 0, 0.12);
-    --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.16);
-    --shadow-xl: 0 24px 60px rgba(0, 0, 0, 0.25);
+    /* ── Shadows (softer, blue-tinted for editorial feel) ── */
+    --shadow-sm: 0 2px 8px rgba(26, 43, 76, 0.06);
+    --shadow-md: 0 8px 32px rgba(26, 43, 76, 0.08);
+    --shadow-lg: 0 16px 48px rgba(26, 43, 76, 0.10);
+    --shadow-xl: 0 24px 60px rgba(26, 43, 76, 0.14);
 }

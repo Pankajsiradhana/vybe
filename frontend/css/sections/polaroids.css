@@ -1,10 +1,10 @@
 /* ═══════════════════════════════════════════
    VYBE — Scattered Polaroid Outfits
-   Off-white background with scattered tilted cards
+   Powder blue background with elegant scattered cards
    ═══════════════════════════════════════════ */
 
 .polaroids {
-    background: var(--off-white);
+    background: var(--powder-blue-light);
     padding: 120px 48px;
     min-height: 900px;
     position: relative;
@@ -21,10 +21,10 @@
 .polaroids__label {
     font-family: var(--font-body);
     font-size: 10px;
-    font-weight: 500;
-    letter-spacing: 4px;
+    font-weight: 600;
+    letter-spacing: 3px;
     text-transform: uppercase;
-    color: var(--purple);
+    color: var(--teal);
     margin-bottom: 16px;
     display: flex;
     align-items: center;
@@ -35,19 +35,20 @@
     content: '';
     display: inline-block;
     width: 24px;
-    height: 1px;
-    background: var(--purple);
+    height: 1.5px;
+    background: var(--teal);
 }
 
 .polaroids__title {
     font-family: var(--font-display);
     font-size: var(--display-lg);
-    line-height: 0.95;
-    color: var(--black);
+    line-height: 0.98;
+    color: var(--navy);
+    font-weight: 700;
 }
 
 .polaroids__title-accent {
-    color: var(--purple);
+    color: var(--teal);
     font-style: italic;
 }
 
@@ -55,9 +56,9 @@
     margin-top: 24px;
     font-family: var(--font-body);
     font-size: 13px;
-    font-weight: 300;
+    font-weight: 400;
     line-height: 1.9;
-    color: var(--muted);
+    color: var(--charcoal);
     max-width: 380px;
 }
 
@@ -69,8 +70,8 @@
 .polaroid-card {
     background: var(--white);
     padding: 12px 12px 42px 12px;
-    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.12);
-    border-radius: 2px;
+    box-shadow: 0 15px 45px rgba(26, 43, 76, 0.10);
+    border-radius: 4px;
     position: absolute;
     transition: transform 0.4s ease, box-shadow 0.4s ease;
     will-change: transform;
@@ -78,7 +79,7 @@
 
 .polaroid-card:hover {
     transform: scale(1.05) translateY(-10px) !important;
-    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 30px 60px rgba(26, 43, 76, 0.16);
     z-index: 10;
 }
 
@@ -88,6 +89,7 @@
     object-fit: cover;
     display: block;
     background: var(--cream);
+    border-radius: 2px;
 }
 
 /* Concrete Scattered Positions */

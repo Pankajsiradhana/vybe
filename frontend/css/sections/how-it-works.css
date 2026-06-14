@@ -1,11 +1,11 @@
 /* ═══════════════════════════════════════════
    VYBE — How It Works Section
-   Dark background with numbered step cards
+   Off-white background with editorial step cards
    ═══════════════════════════════════════════ */
 
 .how-it-works {
-    background: var(--dark);
-    color: var(--white);
+    background: var(--off-white);
+    color: var(--navy);
     padding: var(--section-padding);
 }
 
@@ -17,18 +17,19 @@
 .how-it-works__label {
     font-family: var(--font-body);
     font-size: 10px;
-    font-weight: 500;
-    letter-spacing: 4px;
+    font-weight: 600;
+    letter-spacing: 3px;
     text-transform: uppercase;
-    color: var(--gold);
+    color: var(--teal);
     margin-bottom: 16px;
 }
 
 .how-it-works__title {
     font-family: var(--font-display);
     font-size: var(--display-md);
-    color: var(--white);
-    letter-spacing: 2px;
+    color: var(--navy);
+    letter-spacing: 0;
+    font-weight: 700;
 }
 
 /* ── Steps Grid ── */
@@ -41,43 +42,45 @@
 
 /* ── Step Card ── */
 .how-it-works__step {
-    background: var(--dark-card);
-    border: 1px solid #2A2A2A;
+    background: var(--white);
+    border: 1px solid var(--border);
     border-radius: 16px;
     padding: 44px 32px;
-    transition: border-color 0.3s ease, transform 0.3s ease;
+    transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .how-it-works__step:hover {
-    border-color: var(--purple);
+    border-color: var(--teal);
     transform: translateY(-8px);
+    box-shadow: var(--shadow-md);
 }
 
 .how-it-works__step-number {
     font-family: var(--font-display);
     font-size: 56px;
-    color: var(--purple);
+    color: var(--teal);
     line-height: 1;
+    font-weight: 700;
 }
 
 .how-it-works__step-title {
     font-family: var(--font-body);
     font-weight: 700;
     font-size: 16px;
-    color: var(--white);
+    color: var(--navy);
     margin: 16px 0 12px;
 }
 
 .how-it-works__step-desc {
     font-family: var(--font-body);
     font-size: 12px;
-    color: #666;
+    color: var(--muted);
     line-height: 1.9;
 }
 
 /* ── Arrow ── */
 .how-it-works__arrow {
-    color: #333;
+    color: var(--border);
     font-size: 28px;
     text-align: center;
 }

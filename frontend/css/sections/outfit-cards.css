@@ -1,6 +1,6 @@
 /* ═══════════════════════════════════════════
-   VYBE — Style Cards (DeepStyle Reference)
-   Yellow border frame with colorful cards
+   VYBE — Style Cards (Editorial Blue Theme)
+   Soft editorial cards with navy accents
    ═══════════════════════════════════════════ */
 
 .style-cards {
@@ -39,16 +39,16 @@
 }
 
 .style-cards__title {
-    font-family: var(--font-body);
+    font-family: var(--font-display);
     font-weight: 700;
     font-size: clamp(32px, 5vw, 56px);
-    color: var(--black);
+    color: var(--navy);
     line-height: 1.1;
 }
 
 .style-cards__subtitle {
-    font-family: var(--font-body);
-    font-size: 13px;
+    font-family: var(--font-accent);
+    font-size: 14px;
     color: var(--muted);
     font-style: italic;
     margin-top: 12px;
@@ -57,7 +57,7 @@
 /* ── Cards Layout ── */
 .style-cards__grid {
     position: relative;
-    min-height: 600px;
+    min-height: 420px;
     max-width: 1100px;
     margin: 0 auto;
 }
@@ -66,15 +66,20 @@
     position: absolute;
     border-radius: var(--card-radius);
     overflow: hidden;
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 8px 32px rgba(26, 43, 76, 0.10);
     transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94),
-        z-index 0s;
+        box-shadow 0.4s ease, z-index 0s;
     cursor: pointer;
 }
 
 .style-card:hover {
-    transform: scale(1.02) !important;
+    transform: scale(1.02);
     z-index: 10;
+    box-shadow: 0 16px 48px rgba(26, 43, 76, 0.15);
+}
+
+.style-card--3:hover {
+    transform: translateX(-50%) scale(1.02) !important;
 }
 
 .style-card__image {
@@ -92,7 +97,7 @@
     justify-content: center;
     font-family: var(--font-body);
     font-size: 11px;
-    color: rgba(255, 255, 255, 0.6);
+    color: rgba(255, 255, 255, 0.7);
     text-align: center;
     padding: 16px;
 }
@@ -102,15 +107,16 @@
     bottom: 0;
     left: 0;
     right: 0;
-    background: linear-gradient(transparent, rgba(0, 0, 0, 0.6));
+    background: linear-gradient(transparent, rgba(26, 43, 76, 0.7));
     padding: 40px 16px 20px;
 }
 
 .style-card__label h3 {
     font-family: var(--font-display);
     font-size: 20px;
-    letter-spacing: 3px;
+    letter-spacing: 1px;
     color: var(--white);
+    font-weight: 600;
 }
 
 .style-card__label p {
@@ -123,7 +129,7 @@
 
 /* ── Individual Card Base Styles ── */
 .style-card--1 {
-    background: var(--purple-light);
+    background: var(--powder-blue);
 }
 
 .style-card--2 {
@@ -131,15 +137,15 @@
 }
 
 .style-card--3 {
-    background: var(--purple);
+    background: var(--navy);
 }
 
 .style-card--4 {
-    background: var(--gold);
+    background: var(--teal);
 }
 
 .style-card--5 {
-    background: var(--purple-tint);
+    background: var(--powder-blue-light);
 }
 
 /* ── Individual Card Positions ── */
@@ -188,7 +194,7 @@
 }
 
 .style-cards__sticker--star {
-    color: var(--black);
+    color: var(--teal);
     font-size: 24px;
     animation: pulseScale 2s ease-in-out infinite;
 }
@@ -212,7 +218,7 @@
 .style-cards__badge-circle {
     width: 100%;
     height: 100%;
-    border: 1.5px solid var(--black);
+    border: 1.5px solid var(--navy);
     border-radius: 50%;
     position: relative;
     animation: circularRotate 10s linear infinite;
@@ -231,12 +237,12 @@
     font-size: 8px;
     letter-spacing: 2px;
     text-transform: uppercase;
-    fill: var(--black);
+    fill: var(--navy);
 }
 
 .style-cards__badge-arrow {
     font-size: 14px;
-    color: var(--black);
+    color: var(--navy);
     position: absolute;
 }
 
@@ -250,16 +256,17 @@
 
 .style-cards__quote-mark {
     font-size: 48px;
-    color: var(--border);
+    color: var(--teal);
     line-height: 1;
     font-family: var(--font-accent);
+    opacity: 0.5;
 }
 
 .style-cards__quote-text {
-    font-family: var(--font-body);
-    font-size: 14px;
+    font-family: var(--font-accent);
+    font-size: 16px;
     font-style: italic;
-    color: var(--muted);
+    color: var(--charcoal);
     line-height: 1.8;
     margin: 8px 0;
 }
@@ -267,7 +274,7 @@
 .style-cards__quote-author {
     font-family: var(--font-body);
     font-size: 11px;
-    color: var(--border);
+    color: var(--muted);
     letter-spacing: 2px;
     text-transform: uppercase;
 }

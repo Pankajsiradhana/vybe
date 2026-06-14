@@ -1,11 +1,11 @@
 /* ═══════════════════════════════════════════
    VYBE — Footer
-   Dark minimal footer
+   Navy editorial footer
    ═══════════════════════════════════════════ */
 
 .footer {
-    background: var(--black);
-    border-top: 1px solid #1A1A1A;
+    background: var(--navy);
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
     padding: 48px;
     display: flex;
     align-items: center;
@@ -15,21 +15,22 @@
 .footer__logo {
     font-family: var(--font-display);
     font-size: 24px;
-    letter-spacing: 12px;
+    letter-spacing: 8px;
     color: var(--white);
+    font-weight: 700;
 }
 
 .footer__tagline {
     font-family: var(--font-accent);
     font-style: italic;
     font-size: 12px;
-    color: #444;
+    color: rgba(176, 212, 227, 0.6);
 }
 
 .footer__copy {
     font-family: var(--font-body);
     font-size: 10px;
-    color: #333;
+    color: rgba(176, 212, 227, 0.4);
     text-transform: uppercase;
     letter-spacing: 1px;
 }

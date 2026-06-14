@@ -27,7 +27,7 @@ export function initWaitlist() {
             input.style.borderColor = '#C9184A';
             input.style.animation = 'shake 0.4s ease';
             setTimeout(() => {
-                input.style.borderColor = '#333';
+                input.style.borderColor = '';
                 input.style.animation = '';
             }, 1500);
             return;

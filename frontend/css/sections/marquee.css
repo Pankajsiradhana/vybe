@@ -1,10 +1,10 @@
 /* ═══════════════════════════════════════════
    VYBE — Marquee Strip
-   Infinite scrolling text bar
+   Infinite scrolling text bar (Navy theme)
    ═══════════════════════════════════════════ */
 
 .marquee {
-    background: var(--black);
+    background: var(--navy);
     padding: 16px 0;
     overflow: hidden;
     position: relative;
@@ -37,14 +37,15 @@
     padding: 0 16px;
     font-family: var(--font-display);
     font-size: 15px;
-    letter-spacing: 4px;
+    letter-spacing: 3px;
     color: var(--white);
-    opacity: 0.75;
+    opacity: 0.8;
     white-space: nowrap;
+    font-weight: 500;
 }
 
 .marquee__star {
-    color: var(--purple);
+    color: var(--teal-light);
     opacity: 1;
     padding: 0 16px;
     font-size: 14px;
